@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:webfeeds="http://webfeeds.org/rss/1.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>古时的风筝</title><link>https://www.moonkite.cn/</link><description>Recent content on 古时的风筝</description><webfeeds:icon>https://www.moonkite.cn/images/photo.png</webfeeds:icon><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><lastBuildDate>Mon, 14 Aug 2023 08:56:23 +0800</lastBuildDate><atom:link href="https://www.moonkite.cn/index.xml" rel="self" type="application/rss+xml"/><item><title>终于知道公钥、私钥、对称、非对称加密是什么了</title><link>https://www.moonkite.cn/category/java/%E5%85%AC%E9%92%A5%E7%A7%81%E9%92%A5%E9%9D%9E%E5%AF%B9%E7%A7%B0%E5%8A%A0%E5%AF%86/</link><pubDate>Mon, 14 Aug 2023 08:56:23 +0800</pubDate><guid>https://www.moonkite.cn/category/java/%E5%85%AC%E9%92%A5%E7%A7%81%E9%92%A5%E9%9D%9E%E5%AF%B9%E7%A7%B0%E5%8A%A0%E5%AF%86/</guid><description>终于知道公钥、私钥、对称、非对称加密是什么了</description><content:encoded><![CDATA[<p>有接入过第三方服务的同学应该都接触过公钥、私钥这类的说明，尤其是一些对参数要求验证的服务，比如支付类的。</p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:webfeeds="http://webfeeds.org/rss/1.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>古时的风筝</title><link>https://www.showcodeba.com/</link><description>Recent content on 古时的风筝</description><webfeeds:icon>https://www.showcodeba.com/images/photo.png</webfeeds:icon><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><lastBuildDate>Mon, 14 Aug 2023 08:56:23 +0800</lastBuildDate><atom:link href="https://www.showcodeba.com/index.xml" rel="self" type="application/rss+xml"/><item><title>终于知道公钥、私钥、对称、非对称加密是什么了</title><link>https://www.showcodeba.com/category/java/%E5%85%AC%E9%92%A5%E7%A7%81%E9%92%A5%E9%9D%9E%E5%AF%B9%E7%A7%B0%E5%8A%A0%E5%AF%86/</link><pubDate>Mon, 14 Aug 2023 08:56:23 +0800</pubDate><guid>https://www.showcodeba.com/category/java/%E5%85%AC%E9%92%A5%E7%A7%81%E9%92%A5%E9%9D%9E%E5%AF%B9%E7%A7%B0%E5%8A%A0%E5%AF%86/</guid><description>终于知道公钥、私钥、对称、非对称加密是什么了</description><content:encoded><![CDATA[<p>有接入过第三方服务的同学应该都接触过公钥、私钥这类的说明，尤其是一些对参数要求验证的服务，比如支付类的。</p>
 <p>通常对于高保密要求的参数都会有加密要求，这时候，如果你之前不了解加密算法，就很容易被公钥、私钥的使用给绕迷糊了。有时候虽然接口都调通了，但是还是一头雾水，这就通了?</p>
 <p>那接下来我们就来解开这团迷雾。咱们只讲逻辑和一部分逻辑，不讲数学算法，因为数学这块儿我也不是很懂。</p>
 <p>加密算法在大类上分为对称机密和非对称加密，都用来加密，只不过使用场景、性能、安全性方面有些不同。</p>
@@ -15,10 +15,10 @@
 <li>然后每一组是三个数字，第一个数字表示所在页，第二个数字表示所在行，第三个数字表示所在列（第几个字），所以 <code>232 10 5</code>，表示第 232 页，第 10 行，第 5 个字。</li>
 </ol>
 <p>还有，比如我之前有个温州的同事，他打电话的时候对于我们来说就是语音加密了，能听见他的声音，但是说的是什么内容一个字也听不出来。这也可以理解为一种加密，把普通话的发音转换成温州方言的发音。</p>
-<p><img src="https://hexo.moonkite.cn/blog/image-20230814112751914.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/image-20230814112751914.png"></p>
 <h2 id="对称加密">对称加密</h2>
 <p>对称加密中所说的对称是对加密和解密而言的，也就是加密和解密的过程使用相同的密钥。</p>
-<p><img src="https://hexo.moonkite.cn/blog/image-20230814114816786.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/image-20230814114816786.png"></p>
 <p>我们经常用到的落库加密、文件加密都可以使用对称加密的方式。</p>
 <p>目前最常用也是最安全的对称加密算法是 AES，AES 还分为 AES-128、AES-192 和 AES256，后面的数字代表加密密钥的位数，位数越高呢，加密效果也就越好，更加不容易被破解。同时，位数越高，加密和解密过程中的计算量也会越大，内存占用也就更大，消耗的资源更多，需要的时间也就更长。</p>
 <p>有利有弊，看你的需求而定。基本上，一般场景下 128 位就足够安全了。AES 到目前为止，可以说没有漏洞，而且 128 位就可以保证不会被暴力破解。而更高位数的可能会用到国家级的保密数据上。</p>
@@ -33,12 +33,12 @@
 <p>由于对称加密的密钥分发问题，非对称加密算法可以完美的解决。</p>
 <p>刚毕业不就的时候，和第三方服务做集成，有关于接口参数加密的指引文档，虽然按照人家提供的 demo 可以正常集成，但是文档上说的公钥、私钥还是搞的很迷糊。</p>
 <p>现在就来捋一捋啊，就以第三方服务角度来说。假设我是一个支付服务商，为大家提供支付接口的。</p>
-<p><img src="https://hexo.moonkite.cn/blog/image-20230814154311673.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/image-20230814154311673.png"></p>
 <p><strong>公钥</strong></p>
 <p>公钥是开放的，谁都可以获取。我作为一个支付服务商，任何到我平台上注册的用户都可以获取到公钥，公钥可以是相同的。</p>
 <p><strong>私钥</strong></p>
 <p>私钥是绝密的，我作为一个支付服务商，必须将私钥妥善保存，无论是保存在数据库中还是保存在服务器，都必须保证私钥不对外，只有我自己可以使用。</p>
-<p><img src="https://hexo.moonkite.cn/blog/image-20230814133955745.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/image-20230814133955745.png"></p>
 <ol>
 <li>使用我服务的用户获取公钥；</li>
 <li>调用方（客户）用公钥对接口参数进行加密，然后调用接口；</li>
@@ -49,7 +49,7 @@
 <p>最常用的非对称加密算法是 RSA ，RSA 有 1024、2048、3072、4096、8129、16384 甚至更多位。目前 <strong>3072</strong> 位及以上的密钥长度被认为是安全的，曾经大量使用的 <strong>2048</strong> 位 RSA 现在被破解的风险在不断提升，已经不推荐使用了</p>
 <p>RSA 算法的性能要比对称加密 AES 算法差 1000 倍左右，虽然数学原理上不太明白，但是有数学常识就可以知道，使用不同的密钥进行加密和解密，必然要比使用相同密钥的算法复杂很多，由此肯定会带来性能上的开销。</p>
 <p>非对称加密适合用于那些对安全性要求更高的场景，例如支付场景、数字证书、数据加密传输等等。</p>
-]]></content:encoded></item><item><title>什么时候用 Runnable？什么时候用 Callable ？</title><link>https://www.moonkite.cn/category/java/Runable%E5%92%8CCallable/</link><pubDate>Mon, 07 Aug 2023 08:56:23 +0800</pubDate><guid>https://www.moonkite.cn/category/java/Runable%E5%92%8CCallable/</guid><description>什么时候用 Runnable？什么时候用 Callable ？</description><content:encoded><![CDATA[<p><strong>大家好，我是风筝。</strong></p>
+]]></content:encoded></item><item><title>什么时候用 Runnable？什么时候用 Callable ？</title><link>https://www.showcodeba.com/category/java/Runable%E5%92%8CCallable/</link><pubDate>Mon, 07 Aug 2023 08:56:23 +0800</pubDate><guid>https://www.showcodeba.com/category/java/Runable%E5%92%8CCallable/</guid><description>什么时候用 Runnable？什么时候用 Callable ？</description><content:encoded><![CDATA[<p><strong>大家好，我是风筝。</strong></p>
 <p>提到 Java 就不得不说多线程了，就算你不想说，面试官也得让你说呀，对不对。那说到多线程，就不得提线程了（这不废话吗）。那说到线程，就不得不说<code>Runnable</code>和<code>Callable</code>这两个家伙了。</p>
 <p>说熟悉也是真熟悉，在刚学习多线程的时候，第一个例子大概就是下面这样子的。</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-java" data-lang="java"><span class="line"><span class="cl"><span class="k">new</span><span class="w"> </span><span class="n">Thread</span><span class="p">(</span><span class="k">new</span><span class="w"> </span><span class="n">Runnable</span><span class="p">()</span><span class="w"> </span><span class="p">{</span><span class="w">
@@ -144,13 +144,13 @@
 <h2 id="最后">最后</h2>
 <p><code>Runnable</code> 在 <code>java.lang</code>这个包下，而当 JDK1.5 发布的时候，新加入的 <code>Callable</code>被安置在了 <code>java.util.concurrent</code>这个包下，这是 Java 里有名的并发编程相关包，各种锁啊、多线程工具类啊，都被放在这个包下。按道理，<code>Runnable</code> 也应该在这里才对。</p>
 <p>可见再厉害的项目也是随着项目的扩大而慢慢的规划，而前期的一些看似不太合理的地方，只能做兼容和妥协。</p>
-]]></content:encoded></item><item><title>如何用 Docker 快速搭建开发环境</title><link>https://www.moonkite.cn/category/java/docker%E6%90%AD%E5%BB%BA%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83/</link><pubDate>Thu, 27 Jul 2023 08:56:23 +0800</pubDate><guid>https://www.moonkite.cn/category/java/docker%E6%90%AD%E5%BB%BA%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83/</guid><description>如何用 Docker 快速搭建开发环境</description><content:encoded><![CDATA[<p><strong>大家好，我是风筝</strong></p>
+]]></content:encoded></item><item><title>如何用 Docker 快速搭建开发环境</title><link>https://www.showcodeba.com/category/java/docker%E6%90%AD%E5%BB%BA%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83/</link><pubDate>Thu, 27 Jul 2023 08:56:23 +0800</pubDate><guid>https://www.showcodeba.com/category/java/docker%E6%90%AD%E5%BB%BA%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83/</guid><description>如何用 Docker 快速搭建开发环境</description><content:encoded><![CDATA[<p><strong>大家好，我是风筝</strong></p>
 <p>有些时候我们需要在本地搭开发环境，比如平时学习新技术的时候。或者有时候公司的项目需要在本地建一套类似的，方便调试修改。</p>
 <p>开发环境可能包括 MySQL、Redis、Nginx、MQ 、Elasticsearch 等等，今天用的是 MySQL，明天又用 PostgreSQL 了，如果用啥都在本机装一下的话，倒也不是不可以，但是就非常麻烦了，而且有时候安装会遇到各种各样的问题，很是不爽。</p>
 <p>有什么快速有优雅的方式没有？</p>
 <p>就是我们今天要说的 Docker 了，Docker 到现在为止，早就不是什么新技术了，甚至可以说是很普遍很大众的技术方案了。</p>
 <p>我记得我最早开始用 Docker 已经是 2015 年了，到现在已经快 8 年了。只能感叹，时间过得是真快呀！</p>
-<p><img src="https://hexo.moonkite.cn/blog/81shots_so.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/81shots_so.png"></p>
 <p>那段时间也把 Docker 安利给了不少同学、同事，我只是这样告诉他们：“这玩意儿在本地搭一套开发环境真的很方便”，至于它后来发展成现在的规模，我也是没想到的。</p>
 <p>如果你是个开发老手儿，相信你早就用起来了。而如果你是个新手，那也要尽快用起来了，不仅能节省搭建环境的时间，还能学习学习，毕竟现在容器化部署方式很普遍了，多了解了解还是非常有必要的。</p>
 <h2 id="docker-原理和基础命令">Docker 原理和基础命令</h2>
@@ -181,16 +181,16 @@
 <p>如果你只用 Mac 的话，也可以安装 <strong>OrbStack</strong>（https://orbstack.dev/），据说比 Docker Desktop 要流畅一些。</p>
 <h3 id="下载安装">下载安装</h3>
 <p>访问 Docker Desktop 官网 <a href="https://www.docker.com/products/docker-desktop/">https://www.docker.com/products/docker-desktop/</a>，根据你的系统下载对应的版本。</p>
-<p><img src="https://hexo.moonkite.cn/blog/763shots_so.png" alt="763shots_so"></p>
+<p><img alt="763shots_so" src="https://hexo.moonkite.cn/blog/763shots_so.png"></p>
 <p>下载完一键安装就可以了，Docker 环境直接帮你装好了，省心省事儿。下面是它的控制台界面。左侧导航可以查看镜像列表、容器列表、映射的 Volumes。</p>
-<p><img src="https://hexo.moonkite.cn/blog/425shots_so.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/425shots_so.png"></p>
 <p>我们在命令行输入 <code>docker -v</code>，如果出现正确的版本号，说明 docker 服务已经安装正常了。</p>
 <blockquote>
 <p>Docker version 24.0.2, build cb74dfc</p>
 </blockquote>
 <p>接下来有一件事儿是必须要做的，那就是设置国内镜像源，道理大家都懂，你要是用国外的镜像源，一天都不一定能搞下来一个。</p>
 <p>点击「设置」按钮，在左侧选择「Docker Engine」</p>
-<p><img src="https://hexo.moonkite.cn/blog/21shots_so.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/21shots_so.png"></p>
 <p>,然后在右侧的配置框中添加如下配置，加到最下面即可：</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-shell" data-lang="shell"><span class="line"><span class="cl"><span class="s2">&#34;registry-mirrors&#34;</span>: <span class="o">[</span>
 </span></span><span class="line"><span class="cl">    <span class="s2">&#34;https://docker.mirrors.ustc.edu.cn&#34;</span>,
@@ -201,14 +201,14 @@
 <p>MySQL、Nginx、Redis、Zookeeper 这些都是服务，每一个都可以按照这种方式安装，不管你的项目需要多少个服务，一个个安装就好了，很快的呦。</p>
 <p>正好我最进要学一下 PostgreSQL，我就直接启动一个 docker 容器了，不在本地安装了。当然了，像数据库这种 I/O 型的应用是不建议容器化的，但是本地开发测试无所谓。</p>
 <p>在这个搜索框输入关键词，查找对应的镜像，我在这里输入关键词 <code>PostgreSQL</code>。如果安装 Nginx 那就是输入 Nginx，以此类推。</p>
-<p><img src="https://hexo.moonkite.cn/blog/search.png" alt="search"></p>
+<p><img alt="search" src="https://hexo.moonkite.cn/blog/search.png"></p>
 <p>看，出来了一大堆，我一般都是找第一个，也就是下载量最大的这个。</p>
-<p><img src="https://hexo.moonkite.cn/blog/894-result.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/894-result.png"></p>
 <p>可以 <code>pull</code> 或者 <code>run</code>，pull 是拉取镜像，run 是拉取镜像+启动容器。</p>
-<p><img src="https://hexo.moonkite.cn/blog/image-20230725173926556.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/image-20230725173926556.png"></p>
 <p>我一般都是直接 <code>run</code>，点一下 <code>run</code>，等一会儿，因为前面已经设置了国内镜像源，所以速度很快，十几秒钟。（根据网速快慢不同，因为要下载镜像文件，有的应用有上百 M）</p>
 <p>下载完之后，因为选的是 <code>run</code>，所以直接弹出了启动参数。</p>
-<p><img src="https://hexo.moonkite.cn/blog/image-20230725181057855.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/image-20230725181057855.png"></p>
 <p><strong>设置镜像名称</strong></p>
 <p>容器名称（Container name）就是为了我们一看到它就知道是干什么的，用来方便管理的，我就直接命名为 <code>PostgreSQL</code>了。</p>
 <p><strong>设置端口映射（Ports）</strong></p>
@@ -222,18 +222,18 @@
 <p>因为 PostgreSQL 需要密码，所以这里就设置一个密码的环境变量 <code>POSTGRES_PASSWORD</code>。</p>
 <p>都设置好之后，点击<code>run</code>按钮，启动容器。</p>
 <p>然后我们看到容器已经启动了，有相应的日志打印出来。</p>
-<p><img src="https://hexo.moonkite.cn/blog/805shots_so.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/805shots_so.png"></p>
 <p>然后点击左侧的<code>Containers</code>，可以看到已经启动的容器和一些基本配置。</p>
-<p><img src="https://hexo.moonkite.cn/blog/478shots_so.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/478shots_so.png"></p>
 <p>然后就可以通过客户端进行连接了。</p>
-<p><img src="https://hexo.moonkite.cn/blog/image-20230725183859472.png" alt=""></p>
-<p><img src="https://hexo.moonkite.cn/blog/283shots_so.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/image-20230725183859472.png"></p>
+<p><img src="https://hexo.moonkite.cn/blog/283shots_so.png"></p>
 <p>另外，还可以在容器详情中查看容器的内部文件、状态、配置信息、日志等，以及进入命令行。</p>
-<p><img src="https://hexo.moonkite.cn/blog/746shots_so.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/746shots_so.png"></p>
 <h2 id="最后">最后</h2>
 <p>第一次可能比较慢，熟悉了之后就非常快了，比你在本地直接安装配置要快的多，而且一些软件安装配置起来非常繁琐，会浪费很多不必要的时间。</p>
 <p>还有很多开源的框架、应用提供 docker 版本，掌握了这个方法后，可以很快的安装这些框架、应用来验证和使用，用户体验直接上升一个数量级。</p>
-]]></content:encoded></item><item><title>什么是零拷贝|Java中的零拷贝</title><link>https://www.moonkite.cn/category/java/%E4%BB%80%E4%B9%88%E6%98%AF%E9%9B%B6%E6%8B%B7%E8%B4%9D/</link><pubDate>Sun, 23 Jul 2023 08:56:23 +0800</pubDate><guid>https://www.moonkite.cn/category/java/%E4%BB%80%E4%B9%88%E6%98%AF%E9%9B%B6%E6%8B%B7%E8%B4%9D/</guid><description>零拷贝是什么</description><content:encoded><![CDATA[<p><strong>大家好，我是风筝</strong></p>
+]]></content:encoded></item><item><title>什么是零拷贝|Java中的零拷贝</title><link>https://www.showcodeba.com/category/java/%E4%BB%80%E4%B9%88%E6%98%AF%E9%9B%B6%E6%8B%B7%E8%B4%9D/</link><pubDate>Sun, 23 Jul 2023 08:56:23 +0800</pubDate><guid>https://www.showcodeba.com/category/java/%E4%BB%80%E4%B9%88%E6%98%AF%E9%9B%B6%E6%8B%B7%E8%B4%9D/</guid><description>零拷贝是什么</description><content:encoded><![CDATA[<p><strong>大家好，我是风筝</strong></p>
 <p>我们总会在各种地方看到零拷贝，那零拷贝到底是个什么东西。</p>
 <p>接下来，让我们来理一理啊。</p>
 <p>拷贝说的是计算机里的 I/O 操作，也就是数据的读写操作。计算机可是一个复杂的家伙，包括软件和硬件两大部分，软件主要指操作系统、驱动程序和应用程序。硬件那就多了，CPU、内存、硬盘等等一大堆东西。</p>
@@ -245,7 +245,7 @@
 <p>过程本来是很复杂的，所以大学课程里要通过《操作系统》、《计算机组成原理》来专门讲计算机的软硬件。</p>
 <h3 id="简化版读操作流程">简化版读操作流程</h3>
 <p>那么细的没办法讲来，所以，我们把这个读写过程简化一下，忽略大多数细节，只讲流程。</p>
-<p><img src="https://hexo.moonkite.cn/blog/image-20230719182852190.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/image-20230719182852190.png"></p>
 <p>上图是应用程序进行一次读操作的过程。</p>
 <ol>
 <li>应用程序先发起读操作，准备读取数据了；</li>
@@ -255,7 +255,7 @@
 </ol>
 <h3 id="详细的读写操作流程">详细的读写操作流程</h3>
 <p>下面是一个更详细的 I/O 读写过程。这个图可好用极了，我会借助这个图来厘清 I/O 操作的一些基础但非常重要的概念。</p>
-<p><img src="https://hexo.moonkite.cn/blog/%E4%BC%A0%E7%BB%9FIO%E8%AF%BB%E5%86%992.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/%E4%BC%A0%E7%BB%9FIO%E8%AF%BB%E5%86%992.png"></p>
 <p>先看一下这个图，上面红粉色部分是读操作，下面蓝色部分是写操作。</p>
 <p>如果一下子看着有点儿迷糊的话，没关系，看看下面几个概念就清楚了。</p>
 <h4 id="应用程序">应用程序</h4>
@@ -280,7 +280,7 @@
 <h4 id="模式切换">模式切换</h4>
 <p>计算机为了安全性考虑，区分了内核态和用户态，应用程序不能直接调用内核资源，必须要切换到内核态之后，让内核来调用，内核调用完资源，再返回给应用程序，这个时候，系统在切换会用户态，应用程序在用户态下才能处理数据。</p>
 <p>上述过程其实一次读和一次写都分别发生了两次模式切换。</p>
-<p><img src="https://hexo.moonkite.cn/blog/%E6%A8%A1%E6%80%81%E5%88%87%E6%8D%A2.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/%E6%A8%A1%E6%80%81%E5%88%87%E6%8D%A2.png"></p>
 <h4 id="内核缓冲区">内核缓冲区</h4>
 <p>内核缓冲区指内存中专门用来给内核直接使用的内存空间。可以把它理解为应用程序和外部存储进行数据交互的一个中间介质。</p>
 <p>应用程序想要读外部数据，要从这里读。应用程序想要写入外部存储，要通过内核缓冲区。</p>
@@ -333,7 +333,7 @@
 <h2 id="实现零拷贝方案">实现零拷贝方案</h2>
 <h3 id="直接内存访问dma">直接内存访问（DMA）</h3>
 <p>DMA 是一种硬件特性，允许外设（如网络适配器、磁盘控制器等）直接访问系统内存，而无需通过 CPU 的介入。在数据传输时，DMA 可以直接将数据从内存传输到外设，或者从外设传输数据到内存，避免了数据在用户态和内核态之间的多次拷贝。</p>
-<p><img src="https://hexo.moonkite.cn/blog/DMA1.png" alt="DMA1"></p>
+<p><img alt="DMA1" src="https://hexo.moonkite.cn/blog/DMA1.png"></p>
 <p>如上图所示，内核将数据读取的大部分数据读取操作都交个了 DMA 控制器，而空出来的资源就可以去处理其他的任务了。</p>
 <h3 id="sendfile">sendfile</h3>
 <p>一些操作系统（例如 Linux）提供了特殊的系统调用，如 sendfile，在网络传输文件时实现零拷贝。通过 sendfile，应用程序可以直接将文件数据从文件系统传输到网络套接字或者目标文件，而无需经过用户缓冲区和内核缓冲区。</p>
@@ -345,7 +345,7 @@
 <p>而用了 sendfile，用户缓冲区和内核缓冲区的拷贝都不用了，节省了一大部分的开销。</p>
 <h3 id="共享内存">共享内存</h3>
 <p>使用共享内存技术，应用程序和内核可以共享同一块内存区域，避免在用户态和内核态之间进行数据拷贝。应用程序可以直接将数据写入共享内存，然后内核可以直接从共享内存中读取数据进行传输，或者反之。</p>
-<p><img src="https://hexo.moonkite.cn/blog/image-20230721145324364.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/image-20230721145324364.png"></p>
 <p>通过共享一块儿内存区域，实现数据的共享。就像程序中的引用对象一样，实际上就是一个指针、一个地址。</p>
 <h3 id="内存映射文件memory-mapped-files">内存映射文件（Memory-mapped Files）</h3>
 <p>内存映射文件直接将磁盘文件映射到应用程序的地址空间，使得应用程序可以直接在内存中读取和写入文件数据，这样一来，对映射内容的修改就是直接的反应到实际的文件中。</p>
@@ -448,12 +448,12 @@
 <p>传输 109.92 M 字节到目标文件
 耗时: 0.663 秒</p>
 </blockquote>
-]]></content:encoded></item><item><title>剑走偏锋，无头浏览器是什么神奇的家伙</title><link>https://www.moonkite.cn/category/other/%E6%97%A0%E5%A4%B4%E6%B5%8F%E8%A7%88%E5%99%A8/</link><pubDate>Thu, 13 Jul 2023 08:56:23 +0800</pubDate><guid>https://www.moonkite.cn/category/other/%E6%97%A0%E5%A4%B4%E6%B5%8F%E8%A7%88%E5%99%A8/</guid><description>浏览器是再熟悉不过的东西了，几乎每个人用过，比如 Chrome、FireFox、Safari，尤其是我们程序员，可谓开发最强辅助，摸鱼最好的伴</description><content:encoded><![CDATA[<p><img src="https://hexo.moonkite.cn/blog/%E6%97%A0%E5%A4%B4%E6%B5%8F%E8%A7%88%E5%99%A8.png" alt=""></p>
+]]></content:encoded></item><item><title>剑走偏锋，无头浏览器是什么神奇的家伙</title><link>https://www.showcodeba.com/category/other/%E6%97%A0%E5%A4%B4%E6%B5%8F%E8%A7%88%E5%99%A8/</link><pubDate>Thu, 13 Jul 2023 08:56:23 +0800</pubDate><guid>https://www.showcodeba.com/category/other/%E6%97%A0%E5%A4%B4%E6%B5%8F%E8%A7%88%E5%99%A8/</guid><description>浏览器是再熟悉不过的东西了，几乎每个人用过，比如 Chrome、FireFox、Safari，尤其是我们程序员，可谓开发最强辅助，摸鱼最好的伴</description><content:encoded><![CDATA[<p><img src="https://hexo.moonkite.cn/blog/%E6%97%A0%E5%A4%B4%E6%B5%8F%E8%A7%88%E5%99%A8.png"></p>
 <p>浏览器是再熟悉不过的东西了，几乎每个人用过，比如 Chrome、FireFox、Safari，尤其是我们程序员，可谓开发最强辅助，摸鱼最好的伴侣。</p>
 <p>浏览器能干的事儿，无头浏览器都能干，而且很多时候比标准浏览器还要更好用，而且能实现一些很好玩儿的功能，我们能借助无头浏览器比肩标准浏览器强大的功能，而且又能灵活的用程序控制的特性，做出一些很有意思的产品功能来，稍后我们细说。</p>
 <h2 id="什么是浏览器">什么是浏览器</h2>
 <p>关于浏览器还有一个很好玩儿的梗，对于一些对计算机、对互联网不太了解的同学，你跟他说浏览器，他/她就默认是百度了，因为好多小白的浏览器都设置了百度为默认页面。所以很多小白将浏览器和搜索引擎（99%是百度）划等号了。</p>
-<p><img src="https://hexo.moonkite.cn/blog/image-20230606155021528.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/image-20230606155021528.png"></p>
 <p>浏览器里我百分之99的时间都是用 Chrome，不过有一说一，这玩意是真耗内存，我基本上是十几、二十几个的 tab 开着，再加上几个 IDEA 进程，16G 的内存根本就不够耗的。</p>
 <p>以 Chrome 浏览器为例，Chrome 由以下几部分组成：</p>
 <ol>
@@ -487,7 +487,7 @@
 <p>服务端渲染使用无头浏览器确实没必要，因为有太多成熟的方案了，连 React 都有服务端渲染的能力(RSC)。</p>
 <h3 id="网页截图功能">网页截图功能</h3>
 <p>我们可能见过一些网站提供下载文字卡片或者图文卡片的功能。比如读到一段想要分享的内容，选中之后将文本端所在的区域生成一张图片。</p>
-<p><img src="https://hexo.moonkite.cn/blog/image-20230606114154145.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/image-20230606114154145.png"></p>
 <p>其实就是通过调用浏览器自身的 API <code>page.screenshot</code>，可以对整个页面或者选定的区域生成图片。</p>
 <p>通过这个方法，我们可以做一个浏览器插件，用户选定某个区域后，直接生成对应的图片。这类功能在手机APP上很常见，在浏览器上一搬的网站都不提供。</p>
 <p>说到这儿好像和无头浏览器都没什么关系吧，这都是标准浏览器中做的事儿，用户已经打开了页面，在浏览器上操作自己看到的内容，顺理成章。</p>
@@ -641,11 +641,11 @@
 </span></span></span><span class="line"><span class="cl"><span class="w">  </span><span class="n">screenShotJueJin</span><span class="p">(</span><span class="s">&#34;https://juejin.cn/post/7239715628172902437&#34;</span><span class="p">,</span><span class="w"> </span><span class="s">&#34;/Users/fengzheng/Desktop/PICTURE/juejin.jpeg&#34;</span><span class="p">);</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w"></span><span class="p">}</span><span class="w">
 </span></span></span></code></pre></div><p>最后的效果是这样的，可以达到很清晰的效果。</p>
-<p><img src="https://hexo.moonkite.cn/blog/image-20230606143425476.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/image-20230606143425476.png"></p>
 <h3 id="网页生成-pdf-功能">网页生成 PDF 功能</h3>
 <p>这个功能可太有用了，可以把一些网页转成离线版的文档。有人说直接保存网页不就行了，除了程序员，大部分人还是更能直接读 PDF ，而不会用离线存储的网页。</p>
 <p>我们可以在浏览器上使用浏览器的「打印」功能，用来将网页转换成 PDF 格式。</p>
-<p><img src="https://hexo.moonkite.cn/blog/image-20230606144145679.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/image-20230606144145679.png"></p>
 <p>但这是直接在页面上操作，如果是批量操作呢，比如想把一个专栏的所有文章都生成 PDF呢，就可以用无头浏览器来做了。</p>
 <p>有的同学说，用其他的库也可以呀，Java 里面有很多生成 PDF 的开源库，可以把 HTML 转成 PDF，比如Apache PDFBox、IText 等，但是这些库应对一般的场景还行，对于那种页面上有延迟加载的图表啊、图片啊、脚本之类的就束手无策了。</p>
 <p>而无头浏览器就可以，你可以监听页面加载完成的事件，可以模拟操作，主动触发页面加载，甚至还可以在页面中添加自定义的样式、脚本等，让生成的 PDF 更加完整、美观。</p>
@@ -732,12 +732,12 @@
 </span></span></span><span class="line"><span class="cl"><span class="w">			 </span><span class="n">JvppeteerUtils</span><span class="p">.</span><span class="na">pdf</span><span class="p">(</span><span class="s">&#34;https://mp.weixin.qq.com/s/MzCyWqcH1TCytpnHI8dVjA&#34;</span><span class="p">,</span><span class="w"> </span><span class="n">filePath</span><span class="p">);</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="p">}</span><span class="w">
 </span></span></span></code></pre></div><p>最终的效果，很清晰，样式都在，基本和页面一模一样。</p>
-<p><img src="https://hexo.moonkite.cn/blog/image-20230606150457020.png" alt=""></p>
-]]></content:encoded></item><item><title>向量数据库是什么</title><link>https://www.moonkite.cn/category/other/%E5%90%91%E9%87%8F%E6%95%B0%E6%8D%AE%E5%BA%93%E6%98%AF%E4%BB%80%E4%B9%88/</link><pubDate>Sun, 02 Jul 2023 08:56:23 +0800</pubDate><guid>https://www.moonkite.cn/category/other/%E5%90%91%E9%87%8F%E6%95%B0%E6%8D%AE%E5%BA%93%E6%98%AF%E4%BB%80%E4%B9%88/</guid><description>最近有朋友面试的时候被面试官问了有关向量数据库的问题，朋友说啥是向量数据库，咋没听过呢。 最近 ChatGPT 以及类似的 AI 产品大火，不仅带火了英伟达的 GPU 芯片</description><content:encoded><![CDATA[<p>最近有朋友面试的时候被面试官问了有关向量数据库的问题，朋友说啥是向量数据库，咋没听过呢。</p>
+<p><img src="https://hexo.moonkite.cn/blog/image-20230606150457020.png"></p>
+]]></content:encoded></item><item><title>向量数据库是什么</title><link>https://www.showcodeba.com/category/other/%E5%90%91%E9%87%8F%E6%95%B0%E6%8D%AE%E5%BA%93%E6%98%AF%E4%BB%80%E4%B9%88/</link><pubDate>Sun, 02 Jul 2023 08:56:23 +0800</pubDate><guid>https://www.showcodeba.com/category/other/%E5%90%91%E9%87%8F%E6%95%B0%E6%8D%AE%E5%BA%93%E6%98%AF%E4%BB%80%E4%B9%88/</guid><description>最近有朋友面试的时候被面试官问了有关向量数据库的问题，朋友说啥是向量数据库，咋没听过呢。 最近 ChatGPT 以及类似的 AI 产品大火，不仅带火了英伟达的 GPU 芯片</description><content:encoded><![CDATA[<p>最近有朋友面试的时候被面试官问了有关向量数据库的问题，朋友说啥是向量数据库，咋没听过呢。</p>
 <p>最近 ChatGPT 以及类似的 AI 产品大火，不仅带火了英伟达的 GPU 芯片，也带火了向量数据库。</p>
 <p>其实向量数据库吧，很早就之前就有了，而且很多公司也在用，只不过最近借着AI的东风，被推到了台前，比如 Pinecone 这家向量数据库公司，估值约为 10 亿美元，刚刚融资 1 亿美元。</p>
 <p>再比如，这个&hellip;&hellip;</p>
-<p><img src="https://hexo.moonkite.cn/blog/image-20230625163312478.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/image-20230625163312478.png"></p>
 <h2 id="什么是向量和向量化">什么是向量和向量化</h2>
 <p>向量数据库，顾名思义，存储的内容是向量。</p>
 <p>那什么又是向量呢？</p>
@@ -750,9 +750,9 @@
 <p>Embedding 是一个多维向量数组，由一系列数字组成，通过相关的算法可以将文本、音频、视频等内容转换为多维向量数组，并最终存储到向量数据库中。</p>
 <p>假设 <code>man</code>的向量数组可表示为 [0.1,0.2,0.1]，<code>woman</code>的向量数组可表示为[0.3,0.1,0.1]。</p>
 <p>下图中可以看到这些多维向量在向量空间中的关系，man和woman之间、king和queen之间，China和Beijing之间。</p>
-<p><img src="https://hexo.moonkite.cn/blog/Fvp0qCEXgAA6bnU.jpeg" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/Fvp0qCEXgAA6bnU.jpeg"></p>
 <p>各种各样的内容进行向量化之后，最终在向量空间会形成或近或疏的关系。比如下面这幅图中可以看出，如果你搜索一个动物相关的内容，肯定（大概率）不会匹配到运动员的那一堆数据中。</p>
-<p><img src="https://hexo.moonkite.cn/blog/1E2148AA-E0A2-4953-99F5-6E5255AC16D4.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/1E2148AA-E0A2-4953-99F5-6E5255AC16D4.png"></p>
 <p>向量化的过程是一个复杂的过程，通常会用到经过大量训练和优化的大模型以及神经网络等厉害的技术，所以，个人或普通公司只能用大厂提供的付费服务，例如OpenAI 的 Ada 模型。</p>
 <p>为什么这么复杂呢，比如基于自然语言处理的方式向量化，不仅要分析文本本身的意思，还会包括情感分析、翻译等工作要处理，例如你搜索英文的 <code>apple</code>,也要能匹配上中文的<code>苹果</code>或其他的语种。还有如果你搜索<code>苹果太难吃了</code>，要不能匹配出<code>苹果太棒了</code>这种结果吧。</p>
 <p>目前主流的Embedding 方法主要有如下这三类：</p>
@@ -767,7 +767,7 @@
 </ol>
 <h4 id="基于图的方法">基于图的方法</h4>
 <p>上述方法都是针对序列文本而设计的，而对于诸如社交网络分析、推荐系统、知识图谱等领域中的问题，如下图所示，数据对象之间更多呈现出图结构：</p>
-<p><img src="https://hexo.moonkite.cn/blog/graph-data.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/graph-data.png"></p>
 <p>基于图的 Embedding 技术是一种将图数据（通常为高维稠密的矩阵）映射为低微稠密向量的过程，能够很好地解决图数据难以高效输入机器学习算法的问题。Graph Embedding 技术将图中的节点以低维稠密向量的形式进行表达，要求在原始图中相似 (不同的方法对相似的定义不同) 的节点其在低维表达空间也接近。常见的方法包括：</p>
 <ol>
 <li>DeepWalk</li>
@@ -792,7 +792,7 @@
 <p>最近的AI热潮掀起了不少新技术，感觉快要学不过来，不过大多数的内容想学也学不会了，只能学学周边技术，用用人家的API了。</p>
 <p>毕竟像OpenAI这种，里面的员工的职位都是xxx科学家，不是xxx工程师了。</p>
 <p>但是，该关注还是要关注一下，说不好哪天就用到自己的产品里了。</p>
-]]></content:encoded></item><item><title>RPC框架的核心是什么？</title><link>https://www.moonkite.cn/category/java/RPC-%E6%A6%82%E8%A7%88/</link><pubDate>Sat, 01 Jul 2023 08:56:23 +0800</pubDate><guid>https://www.moonkite.cn/category/java/RPC-%E6%A6%82%E8%A7%88/</guid><description>什么是 RPC 首先思考这样一个问题，假设你不知道任何框架，现在有两台机器，每台机器上有一个服务，让你在其中的一个服务中调用另一个服务中的接口，怎么</description><content:encoded><![CDATA[<h2 id="什么是-rpc">什么是 RPC</h2>
+]]></content:encoded></item><item><title>RPC框架的核心是什么？</title><link>https://www.showcodeba.com/category/java/RPC-%E6%A6%82%E8%A7%88/</link><pubDate>Sat, 01 Jul 2023 08:56:23 +0800</pubDate><guid>https://www.showcodeba.com/category/java/RPC-%E6%A6%82%E8%A7%88/</guid><description>什么是 RPC 首先思考这样一个问题，假设你不知道任何框架，现在有两台机器，每台机器上有一个服务，让你在其中的一个服务中调用另一个服务中的接口，怎么</description><content:encoded><![CDATA[<h2 id="什么是-rpc">什么是 RPC</h2>
 <p>首先思考这样一个问题，假设你不知道任何框架，现在有两台机器，每台机器上有一个服务，让你在其中的一个服务中调用另一个服务中的接口，怎么样才能做到呢？</p>
 <p>RPC 全称为远程过程调用（Remote Procedure Call Protocol），通俗点来说，就是从一台机器通过网络调用到另一台机器的某个方法。</p>
 <p>那这样说来的话，通过 Socket 调用另一台机器的 Sokcet 服务也是RPC，通过一些 HTTP 请求工具包调用一个远程 HTTP 接口也是 RPC 了。</p>
@@ -825,11 +825,11 @@
 </span></span></span><span class="line"><span class="cl"><span class="w"></span><span class="n">String</span><span class="w"> </span><span class="n">result</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">demoService</span><span class="p">.</span><span class="na">sayHello</span><span class="p">(</span><span class="s">&#34;world&#34;</span><span class="p">);</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w"></span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">&#34;Receive result ======&gt; &#34;</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">result</span><span class="p">);</span><span class="w">
 </span></span></span></code></pre></div><p>这就是现代 RPC 里一个很重要的特性，就是封装，尽量隐藏网络上的细节，让使用者感觉就是在调用本地的方法。</p>
-<p><img src="https://hexo.moonkite.cn/blog/RPC1.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/RPC1.png"></p>
 <p>那在一般的 RPC 框架中，例如 Dubbo、GRPC等，是如何进行封装的呢。</p>
 <p>我们看上面的图，其中调用方和服务提供方都有一个部分叫做存根（Stub），就是靠的它。听上去感觉这词不太容易理解啊，啥叫存根呢，其实说简单点儿就是一个代理方案。</p>
 <p>举个例子，当我们调用本地的一个服务类的某个方法时，实际上这个服务类已经是一个代理类了，调用这个类的某个方法，实际上代理方法中可以加入很多额外的逻辑，比如构造 HTTP 请求、构造TCP 请求等等，最终穿过网络调用到真正的服务提供方的同名方法。</p>
-<p>说到 Java 中的代理技术，相信大家都不陌生，有动态代理、静态代理，不了解的同学可以参考 <a href="https://mp.weixin.qq.com/s?__biz=MzAxMjA0MDk2OA==&amp;mid=2449468644&amp;idx=1&amp;sn=55899dfeadca950bf6033c3e5828d9db&amp;chksm=8fbca283b8cb2b95ee7241fededea8942258deaa085931f646addb1f214bd7b730693dd8135e&amp;token=1613720944&amp;lang=zh_CN#rd">Spring AOP 和 动态代理技术</a> 这篇文章。</p>
+<p>说到 Java 中的代理技术，相信大家都不陌生，有动态代理、静态代理，不了解的同学可以参考 <a href="https://mp.weixin.qq.com/s?__biz=MzAxMjA0MDk2OA==&mid=2449468644&idx=1&sn=55899dfeadca950bf6033c3e5828d9db&chksm=8fbca283b8cb2b95ee7241fededea8942258deaa085931f646addb1f214bd7b730693dd8135e&token=1613720944&lang=zh_CN#rd">Spring AOP 和 动态代理技术</a> 这篇文章。</p>
 <h2 id="协议的实现">协议的实现</h2>
 <p>这里说的协议就是网络通信协议。远程过程调用嘛，那必须得通过网络传输才行，而通过网络传输那就得有遵行规定的协议。</p>
 <p>这个协议是用来规范传输的数据的，所以它是一个应用层协议，比如 HTTP ，而不是传输层的协议，比如 TCP 、UDP 。</p>
@@ -837,7 +837,7 @@
 <p>下图是 HTTP 1.0 协议的格式，包括首部和请求内容，首部可以指定请求方式、URI、版本、内容类型和长度等，内容部分就是真正要传输的数据， 如果是一个 RPC 调用的话，那就是调用方法的参数和一些额外的信息（比如调用的方法名、类名等），首部和内容由一个空行分隔。</p>
 <p>接收端可以根据空行了解哪些是头部，哪些是内容。</p>
 <p>可以通过首部的内容长度字段来进行分配内存或其他操作。</p>
-<p><img src="https://hexo.moonkite.cn/blog/image-20230708192233439.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/image-20230708192233439.png"></p>
 <p>其他的协议都有自己的格式，我们也可以自定义一个协议。如下是一个简单的协议格式：</p>
 <p>通过魔术位可以直接判断是不是本协议数据，如果是的话，再进行处理。</p>
 <p>通过整体长度和首部长度可以确定数据内容的长度，用来解析首部和数据。</p>
@@ -873,11 +873,11 @@
 <p>而像 Protocol Buffers 这种序列化方式，它使用结构化的消息定义语言（IDL）来定义数据结构和服务接口，支持多种编程语言，而且序列化后的二进制也会最大程度的压缩，少占用带宽，有很高的传输效率。</p>
 <h2 id="总结">总结</h2>
 <p>下图是整个 RPC 调用过程的简化版。</p>
-<p><img src="https://hexo.moonkite.cn/blog/%E8%AF%A6%E7%BB%86%E6%B5%81%E7%A8%8B%E5%9B%BE.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/%E8%AF%A6%E7%BB%86%E6%B5%81%E7%A8%8B%E5%9B%BE.png"></p>
 <p>序列化和反序列化功能会在代理中进行，在很多框架中也称这部分为编解码。</p>
 <p>封装的网络请求既有可能是 HTTP 请求，也有可能是 Sockets 请求，比如有很多 RPC 功能都使用 Netty 作为通讯层。</p>
 <p>除了主要的功能外，一个成熟的 RPC 框架还有考虑诸多其他因素，比如性能、安全性、兼容性等等。</p>
-]]></content:encoded></item><item><title>0. Spring Cloud 是什么</title><link>https://www.moonkite.cn/category/SpringCloud/0-Srping-Cloud-%E5%BC%80%E7%AF%87/</link><pubDate>Fri, 02 Jun 2023 08:56:23 +0800</pubDate><guid>https://www.moonkite.cn/category/SpringCloud/0-Srping-Cloud-%E5%BC%80%E7%AF%87/</guid><description>本篇是我的 Spring Cloud 系列的开篇，那么多人都在写 Spring Cloud 的相关文章，为啥我还要写呢? 答：由于本人才疏学浅，学点东西就爱做个笔记，也不奢望多少人看到，主要</description><content:encoded><![CDATA[<p><em>本篇是我的 Spring Cloud 系列的开篇，那么多人都在写 Spring Cloud 的相关文章，为啥我还要写呢?</em></p>
+]]></content:encoded></item><item><title>0. Spring Cloud 是什么</title><link>https://www.showcodeba.com/category/SpringCloud/0-Srping-Cloud-%E5%BC%80%E7%AF%87/</link><pubDate>Fri, 02 Jun 2023 08:56:23 +0800</pubDate><guid>https://www.showcodeba.com/category/SpringCloud/0-Srping-Cloud-%E5%BC%80%E7%AF%87/</guid><description>本篇是我的 Spring Cloud 系列的开篇，那么多人都在写 Spring Cloud 的相关文章，为啥我还要写呢? 答：由于本人才疏学浅，学点东西就爱做个笔记，也不奢望多少人看到，主要</description><content:encoded><![CDATA[<p><em>本篇是我的 Spring Cloud 系列的开篇，那么多人都在写 Spring Cloud 的相关文章，为啥我还要写呢?</em></p>
 <p>答：由于本人才疏学浅，学点东西就爱做个笔记，也不奢望多少人看到，主要是怕自己日后忘记，当然如果有人看到并且学到点东西，我也是非常高兴的。</p>
 <p>Spring Cloud 有众多模块，一旦项目搭起来，有些模块可能就不怎么动了，例如网关、服务注册中心等，知识点就是这样，一旦长时间不用，慢慢印象也就模糊了。</p>
 <p><em>那么多的 Spring Cloud 的文章，我写的有啥不同吗？</em></p>
@@ -922,7 +922,7 @@
 <h2 id="spring-cloud-security">Spring Cloud Security</h2>
 <p>可用做授权服务、单点登录等。如果服务需要做权限控制，那除非你自己实现。不然用到最多的就是 shiro  和 Spring Security 。Spring Boot 中用的比较多的就是 Security，众多授权机制中属于 OAuth2 最为流行。Spring Cloud Security 就是将 Security、OAuth2 做了集成，方便使用。</p>
 <p>除了以上的这些常用功能外，Spring Cloud 还提供了一些其他的模块，具体的可以到 Spring Cloud 官网一看。官网上介绍的更加详细。官网地址:https://spring.io/projects/spring-cloud</p>
-]]></content:encoded></item><item><title>1. Spring Cloud Eureka 实现服务注册与发现</title><link>https://www.moonkite.cn/category/SpringCloud/1-Spring-Cloud-Eureka-%E5%AE%9E%E7%8E%B0%E6%9C%8D%E5%8A%A1%E6%B3%A8%E5%86%8C%E4%B8%8E%E5%8F%91%E7%8E%B0/</link><pubDate>Fri, 02 Jun 2023 08:56:23 +0800</pubDate><guid>https://www.moonkite.cn/category/SpringCloud/1-Spring-Cloud-Eureka-%E5%AE%9E%E7%8E%B0%E6%9C%8D%E5%8A%A1%E6%B3%A8%E5%86%8C%E4%B8%8E%E5%8F%91%E7%8E%B0/</guid><description>Eureka 是 Netflix 开源的服务注册发现组件，服务发现可以说是微服务架构的核心功能了，微服务部署之后，一定要有服务注册和发现的能力，Eureka 就是担任这个</description><content:encoded><![CDATA[<blockquote>
+]]></content:encoded></item><item><title>1. Spring Cloud Eureka 实现服务注册与发现</title><link>https://www.showcodeba.com/category/SpringCloud/1-Spring-Cloud-Eureka-%E5%AE%9E%E7%8E%B0%E6%9C%8D%E5%8A%A1%E6%B3%A8%E5%86%8C%E4%B8%8E%E5%8F%91%E7%8E%B0/</link><pubDate>Fri, 02 Jun 2023 08:56:23 +0800</pubDate><guid>https://www.showcodeba.com/category/SpringCloud/1-Spring-Cloud-Eureka-%E5%AE%9E%E7%8E%B0%E6%9C%8D%E5%8A%A1%E6%B3%A8%E5%86%8C%E4%B8%8E%E5%8F%91%E7%8E%B0/</guid><description>Eureka 是 Netflix 开源的服务注册发现组件，服务发现可以说是微服务架构的核心功能了，微服务部署之后，一定要有服务注册和发现的能力，Eureka 就是担任这个</description><content:encoded><![CDATA[<blockquote>
 <p>Eureka 是 Netflix 开源的服务注册发现组件，服务发现可以说是微服务架构的核心功能了，微服务部署之后，一定要有服务注册和发现的能力，Eureka 就是担任这个角色的。如果你用过 dubbo 的话，那一定知道 dubbo 中服务注册和发现的功能是用 zookeeper 来实现的。</p>
 </blockquote>
 <p>Eureka 目前是 2.x 版本，并且官方已经宣布不再维护更新。不过其实 Eureka 已经很稳定了，当做注册中心完全没有问题。Spring Cloud 集成了 Eureka ，并做了完善的封装。方便我们使用 Spring boot 开发的时候简单配置就可以使用。</p>
@@ -1007,7 +1007,7 @@ Java : 1.8</p>
 </span></span></span><span class="line"><span class="cl"><span class="w"></span><span class="p">}</span><span class="w">
 </span></span></span></code></pre></div><p><code>@EnableEurekaServer</code> 表示使用 Eureka Server 端功能，也就是启动为一个注册中心节点。</p>
 <p>5、运行 Application.java ，访问 http://localhost:3000 即可看到 Eureka 提供的 ui 控制台。</p>
-<p><img src="https://hexo.moonkite.cn/blog/eureka-center.png" alt="eureka-center"></p>
+<p><img alt="eureka-center" src="https://hexo.moonkite.cn/blog/eureka-center.png"></p>
 <h5 id="创建一个服务提供者"><strong>创建一个服务提供者</strong></h5>
 <p>接下来创建一个服务提供者，并注册到上面创建的 Eureka 注册中心。</p>
 <p>1、添加 maven 依赖包</p>
@@ -1071,7 +1071,7 @@ Java : 1.8</p>
 </span></span></span><span class="line"><span class="cl"><span class="w"></span><span class="p">}</span><span class="w">
 </span></span></span></code></pre></div><p><code>@EnableEurekaClient</code> 修饰，表示要注册到注册中心。</p>
 <p>5、启动项目，正常情况下就注册到了 Eureka 注册中心，打开 Eureka 控制台，会看到已经出现了这个服务</p>
-<p><img src="/Users/fengzheng/%E7%9F%A5%E8%AF%86%E7%AE%A1%E7%90%86/%E6%8A%80%E6%9C%AF%E5%86%99%E4%BD%9C/Spring-Cloud/images/eureka-single-provider.png" alt="eureka-single-provider"></p>
+<p><img alt="eureka-single-provider" src="/Users/fengzheng/%E7%9F%A5%E8%AF%86%E7%AE%A1%E7%90%86/%E6%8A%80%E6%9C%AF%E5%86%99%E4%BD%9C/Spring-Cloud/images/eureka-single-provider.png"></p>
 <h5 id="创建一个服务消费者"><strong>创建一个服务消费者</strong></h5>
 <p>有了服务提供者，接下来创建一个消费者来消费一下</p>
 <p>1、引用 maven 包</p>
@@ -1171,7 +1171,7 @@ Java : 1.8</p>
 </span></span></span></code></pre></div><p>其中 feignRequest 方法是使用了 Feign 的方式调用服务接口；</p>
 <p>commonRequest 方法是用 RestTemplate 提供的方法调用服务接口；</p>
 <p>6、最后，启动服务，访问地址：http://localhost:3002/commonRequest 和 http://localhost:3002/feignRequest</p>
-]]></content:encoded></item><item><title>2. Spring Cloud Eureka 实现安全控制</title><link>https://www.moonkite.cn/category/SpringCloud/2-Spring-Cloud-Eureka-%E5%AE%9E%E7%8E%B0%E5%AE%89%E5%85%A8%E6%8E%A7%E5%88%B6/</link><pubDate>Fri, 02 Jun 2023 08:56:23 +0800</pubDate><guid>https://www.moonkite.cn/category/SpringCloud/2-Spring-Cloud-Eureka-%E5%AE%9E%E7%8E%B0%E5%AE%89%E5%85%A8%E6%8E%A7%E5%88%B6/</guid><description>上一篇「Eureka 实现微服务注册发现」讲了用 Eureka 实现单体版的服务注册与发现。因为本篇是在上一篇的基础上的一点扩充，所以读此篇之前要保证看了上</description><content:encoded><![CDATA[<p>上一篇「Eureka 实现微服务注册发现」讲了用 Eureka 实现单体版的服务注册与发现。因为本篇是在上一篇的基础上的一点扩充，所以读此篇之前要保证看了上一篇。</p>
+]]></content:encoded></item><item><title>2. Spring Cloud Eureka 实现安全控制</title><link>https://www.showcodeba.com/category/SpringCloud/2-Spring-Cloud-Eureka-%E5%AE%9E%E7%8E%B0%E5%AE%89%E5%85%A8%E6%8E%A7%E5%88%B6/</link><pubDate>Fri, 02 Jun 2023 08:56:23 +0800</pubDate><guid>https://www.showcodeba.com/category/SpringCloud/2-Spring-Cloud-Eureka-%E5%AE%9E%E7%8E%B0%E5%AE%89%E5%85%A8%E6%8E%A7%E5%88%B6/</guid><description>上一篇「Eureka 实现微服务注册发现」讲了用 Eureka 实现单体版的服务注册与发现。因为本篇是在上一篇的基础上的一点扩充，所以读此篇之前要保证看了上</description><content:encoded><![CDATA[<p>上一篇「Eureka 实现微服务注册发现」讲了用 Eureka 实现单体版的服务注册与发现。因为本篇是在上一篇的基础上的一点扩充，所以读此篇之前要保证看了上一篇。</p>
 <p><strong>Eureka 如果不加安全控制，会存在下列问题</strong>：</p>
 <blockquote>
 <ol>
@@ -1218,13 +1218,13 @@ Java : 1.8</p>
 </code></pre><p><em>4.服务消费者</em></p>
 <p>服务消费者和服务提供者配置方式一致。</p>
 <p>具体的代码已经放到 github。<a href="https://github.com/huzhicheng/spring-cloud-study/tree/master/eureka">源码地址</a></p>
-]]></content:encoded></item><item><title>3. Spring Cloud Eureka 实现高可用服务发现注册中心</title><link>https://www.moonkite.cn/category/SpringCloud/3-Spring-Cloud-Eureka-%E5%AE%9E%E7%8E%B0%E9%AB%98%E5%8F%AF%E7%94%A8%E6%9C%8D%E5%8A%A1%E5%8F%91%E7%8E%B0%E6%B3%A8%E5%86%8C%E4%B8%AD%E5%BF%83/</link><pubDate>Fri, 02 Jun 2023 08:56:23 +0800</pubDate><guid>https://www.moonkite.cn/category/SpringCloud/3-Spring-Cloud-Eureka-%E5%AE%9E%E7%8E%B0%E9%AB%98%E5%8F%AF%E7%94%A8%E6%9C%8D%E5%8A%A1%E5%8F%91%E7%8E%B0%E6%B3%A8%E5%86%8C%E4%B8%AD%E5%BF%83/</guid><description>前两篇实现了单点注册中心的实现，并实现了一个服务提供者和一个消费者，之后在基础上有增加了安全控制。 本篇来实现一个高可用版的服务注册中心。在线</description><content:encoded><![CDATA[<p>前两篇实现了单点注册中心的实现，并实现了一个服务提供者和一个消费者，之后在基础上有增加了安全控制。</p>
+]]></content:encoded></item><item><title>3. Spring Cloud Eureka 实现高可用服务发现注册中心</title><link>https://www.showcodeba.com/category/SpringCloud/3-Spring-Cloud-Eureka-%E5%AE%9E%E7%8E%B0%E9%AB%98%E5%8F%AF%E7%94%A8%E6%9C%8D%E5%8A%A1%E5%8F%91%E7%8E%B0%E6%B3%A8%E5%86%8C%E4%B8%AD%E5%BF%83/</link><pubDate>Fri, 02 Jun 2023 08:56:23 +0800</pubDate><guid>https://www.showcodeba.com/category/SpringCloud/3-Spring-Cloud-Eureka-%E5%AE%9E%E7%8E%B0%E9%AB%98%E5%8F%AF%E7%94%A8%E6%9C%8D%E5%8A%A1%E5%8F%91%E7%8E%B0%E6%B3%A8%E5%86%8C%E4%B8%AD%E5%BF%83/</guid><description>前两篇实现了单点注册中心的实现，并实现了一个服务提供者和一个消费者，之后在基础上有增加了安全控制。 本篇来实现一个高可用版的服务注册中心。在线</description><content:encoded><![CDATA[<p>前两篇实现了单点注册中心的实现，并实现了一个服务提供者和一个消费者，之后在基础上有增加了安全控制。</p>
 <p>本篇来实现一个高可用版的服务注册中心。在线上环境中，使用高可用是最基本的要求，如果有单点故障的时候，不至于整个服务都无响应。</p>
 <p>这里的高可用包括注册中心的高可用，服务提供者注册到服务中心集群上，这样服务消费者发现服务的时候就通过集群来实现，不会出现注册中心不可用，造成整个系统崩溃。</p>
 <p>还包括服务提供者的高可用，一个服务提供者注册多个实例到注册中心，这样，即时有其中某个实例 down 掉，其他实例依然可以提供服务。</p>
 <h2 id="高可用服务注册发现中心">高可用服务注册发现中心</h2>
 <p>下图是 Eureka 官方提供的高可用架构图。</p>
-<p><img src="https://hexo.moonkite.cn/blog/eureka_architecture.png" alt="eureka_architecture"></p>
+<p><img alt="eureka_architecture" src="https://hexo.moonkite.cn/blog/eureka_architecture.png"></p>
 <p>1、创建注册中心，重点在于配置文件</p>
 <p>bootstrap.yml 配置如下：</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-yaml" data-lang="yaml"><span class="line"><span class="cl"><span class="nt">spring</span><span class="p">:</span><span class="w">
@@ -1274,7 +1274,7 @@ Java : 1.8</p>
 <p>*-*通过设置 vm 参数 -Dspring.profiles.active=eureka-center1 在 1989 端口启动注册中心1</p>
 <p>*-*通过设置 vm 参数 -Dspring.profiles.active=eureka-center2 在 1988 端口启动注册中心2。</p>
 <p>之后访问 http://localhost:1988 或 http://localhost:1989 都能进入 eureka ui 界面，并且能看到注册到自身的eureka 服务。</p>
-<p><img src="https://hexo.moonkite.cn/blog/eureka-ha-center.png" alt="eureka-ha-center"></p>
+<p><img alt="eureka-ha-center" src="https://hexo.moonkite.cn/blog/eureka-ha-center.png"></p>
 <p>2、创建高可用的服务提供者，并注册到上面的两个注册中心</p>
 <p>application.yml 配置如下：</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-yaml" data-lang="yaml"><span class="line"><span class="cl"><span class="nt">spring</span><span class="p">:</span><span class="w">
@@ -1316,7 +1316,7 @@ Java : 1.8</p>
 <p>注意，defaultZone 设置了上面启动的两个注册中心服务，中间用逗号隔开。</p>
 <p>之后设置 vm 参数 -Dspring.profiles.active=ha-provider1 启动第一个服务提供者，设置 vm 参数 -Dspring.profiles.active=ha-provider2 启动第二个服务提供者。</p>
 <p>之后打开 eureka ui 界面，看到已经注册到注册中心</p>
-<p><img src="https://hexo.moonkite.cn/blog/eurea-ha-provider.png" alt="eurea-ha-provider"></p>
+<p><img alt="eurea-ha-provider" src="https://hexo.moonkite.cn/blog/eurea-ha-provider.png"></p>
 <p>3、创建服务消费者</p>
 <p>application.yml 配置：</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-yaml" data-lang="yaml"><span class="line"><span class="cl"><span class="nt">spring</span><span class="p">:</span><span class="w">
@@ -1333,12 +1333,12 @@ Java : 1.8</p>
 </span></span></span></code></pre></div><p>启动服务消费者</p>
 <p>通过访问 http 接口，查看服务是否可用，通过日志可以看出每次调用有可能负载到不同的服务提供者实例上。</p>
 <p>4、停掉一个服务提供者。</p>
-<p><img src="https://hexo.moonkite.cn/blog/eureka-ha-provider-down.png" alt="eureka-ha-provider-down"></p>
+<p><img alt="eureka-ha-provider-down" src="https://hexo.moonkite.cn/blog/eureka-ha-provider-down.png"></p>
 <p>访问 http 接口，不影响服务，会自动负载到正常的服务提供者实例上。</p>
 <p>5、停掉一个注册中心实例。</p>
-<p><img src="https://hexo.moonkite.cn/blog/eureka-ha-center-down.png" alt="eureka-ha-center-down"></p>
+<p><img alt="eureka-ha-center-down" src="https://hexo.moonkite.cn/blog/eureka-ha-center-down.png"></p>
 <p>访问 http 接口，仍然不受影响。</p>
-]]></content:encoded></item><item><title>4. Spring Cloud Config 实现配置中心，看这一篇就够了</title><link>https://www.moonkite.cn/category/SpringCloud/4.-Spring-Cloud-Config-%E5%AE%9E%E7%8E%B0%E9%85%8D%E7%BD%AE%E4%B8%AD%E5%BF%83/</link><pubDate>Fri, 02 Jun 2023 08:56:23 +0800</pubDate><guid>https://www.moonkite.cn/category/SpringCloud/4.-Spring-Cloud-Config-%E5%AE%9E%E7%8E%B0%E9%85%8D%E7%BD%AE%E4%B8%AD%E5%BF%83/</guid><description>Spring Cloud Config 是 Spring Cloud 家族中最早的配置中心，虽然后来又发布了 Consul 可以代替配置中心功能，但是 Config 依然适用于 Spring Cloud 项目，通过简单的配置即可实现功能。 配置文件是我</description><content:encoded><![CDATA[<blockquote>
+]]></content:encoded></item><item><title>4. Spring Cloud Config 实现配置中心，看这一篇就够了</title><link>https://www.showcodeba.com/category/SpringCloud/4.-Spring-Cloud-Config-%E5%AE%9E%E7%8E%B0%E9%85%8D%E7%BD%AE%E4%B8%AD%E5%BF%83/</link><pubDate>Fri, 02 Jun 2023 08:56:23 +0800</pubDate><guid>https://www.showcodeba.com/category/SpringCloud/4.-Spring-Cloud-Config-%E5%AE%9E%E7%8E%B0%E9%85%8D%E7%BD%AE%E4%B8%AD%E5%BF%83/</guid><description>Spring Cloud Config 是 Spring Cloud 家族中最早的配置中心，虽然后来又发布了 Consul 可以代替配置中心功能，但是 Config 依然适用于 Spring Cloud 项目，通过简单的配置即可实现功能。 配置文件是我</description><content:encoded><![CDATA[<blockquote>
 <p>Spring Cloud Config 是 Spring Cloud 家族中最早的配置中心，虽然后来又发布了 Consul 可以代替配置中心功能，但是 Config 依然适用于 Spring Cloud 项目，通过简单的配置即可实现功能。</p>
 </blockquote>
 <p>配置文件是我们再熟悉不过的了，尤其是 Spring Boot 项目，除了引入相应的 maven 包之外，剩下的工作就是完善配置文件了，例如 mysql、redis 、security 相关的配置。除了项目运行的基础配置之外，还有一些配置是与我们业务有关系的，比如说七牛存储、短信相关、邮件相关，或者一些业务上的开关。</p>
@@ -1353,7 +1353,7 @@ Java : 1.8</p>
 <p><em>先在 github 中建立配置文件</em></p>
 <p>我创建的仓库地址为：<a href="https://github.com/huzhicheng/config-only-a-demo/tree/master">配置中心仓库</a></p>
 <p>目录结构如下：</p>
-<p><img src="https://hexo.moonkite.cn/blog/273364-20190725084302799-353615966.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/273364-20190725084302799-353615966.png"></p>
 <p>配置文件的内容大致如下，用于区分，略有不同。</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-yaml" data-lang="yaml"><span class="line"><span class="cl"><span class="nt">data</span><span class="p">:</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">  </span><span class="nt">env</span><span class="p">:</span><span class="w"> </span><span class="l">config-eureka-dev</span><span class="w">
@@ -1633,9 +1633,9 @@ Java : 1.8</p>
 <p><em>在 github 中配置 Webhook</em></p>
 <p>这就结束了吗，并没有，总不能每次改了配置后，就用 postman 访问一下 refresh 接口吧，还是不够方便呀。 github 提供了一种 webhook 的方式，当有代码变更的时候，会调用我们设置的地址，来实现我们想达到的目的。</p>
 <p>1、进入 github 仓库配置页面，选择 Webhooks ，并点击 add webhook；
-<img src="https://hexo.moonkite.cn/blog/273364-20190725090559970-931500557.png" alt=""></p>
+<img src="https://hexo.moonkite.cn/blog/273364-20190725090559970-931500557.png"></p>
 <p>2、之后填上回调的地址，也就是上面提到的 actuator/refresh 这个地址，但是必须保证这个地址是可以被 github 访问到的。如果是内网就没办法了。这也仅仅是个演示，一般公司内的项目都会有自己的代码管理工具，例如自建的 gitlab，gitlab 也有 webhook 的功能，这样就可以调用到内网的地址了。</p>
-<p><img src="https://hexo.moonkite.cn/blog/273364-20190725090614229-390401707.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/273364-20190725090614229-390401707.png"></p>
 <p><em>使用 Spring Cloud Bus 来自动刷新多个端</em></p>
 <blockquote>
 <p>Spring Cloud Bus 将分布式系统的节点与轻量级消息代理链接。这可以用于广播状态更改（例如配置更改）或其他管理指令。一个关键的想法是，Bus 就像一个扩展的 Spring Boot 应用程序的分布式执行器，但也可以用作应用程序之间的通信渠道。</p>
@@ -1658,7 +1658,7 @@ Java : 1.8</p>
 </span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="nt">password</span><span class="p">:</span><span class="w"> </span><span class="l">guest</span><span class="w">
 </span></span></span></code></pre></div><p>4、启动两个或多个 client 端，准备来做个测试</p>
 <p>在启动的时候分别加上 vm option：-Dserver.port=3302 和 -Dserver.port=3303 ，然后分别启动就可以了。</p>
-<p><img src="https://hexo.moonkite.cn/blog/273364-20190725090731099-791914304.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/273364-20190725090731099-791914304.png"></p>
 <p>5、分别打开 http://localhost:3302/autoShow 和 http://localhost:3303/autoShow，查看内容，然后修改 github 上配置文件的内容并提交。再次访问这两个地址，数据没有变化。</p>
 <p>6、访问其中一个的 actuator/bus-refresh 地址，注意还是要用 POST 方式访问。之后查看控制台输出，会看到这两个端都有一条这样的日志输出</p>
 <pre tabindex="0"><code>o.s.cloud.bus.event.RefreshListener: Received remote refresh request. Keys refreshed
@@ -1668,7 +1668,7 @@ Java : 1.8</p>
 <p>以上讲了 Spring Cloud Config 最基础的用法，但是如果我们的系统中使用了 Eureka 作为服务注册发现中心，那么 Spring Cloud Config 也应该注册到 Eureka 之上，方便其他服务消费者使用，并且可以注册多个配置中心服务端，以实现高可用。</p>
 <p>好的，接下来就来集成 Spring Cloud Config 到 Eureka 上。</p>
 <p><em>在 github 仓库中增加配置文件</em></p>
-<p><img src="https://hexo.moonkite.cn/blog/273364-20190725090637487-1608990683.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/273364-20190725090637487-1608990683.png"></p>
 <p><em>启动 Eureka Server</em></p>
 <p>首先启动一个 Eureka Server，之前的文章有讲过 Eureka ，可以回过头去看看。<a href="https://mp.weixin.qq.com/s/kGrWQP_n_RCYTTaHbWQ3xQ">Spring Cloud Eureka 实现服务注册发现</a>，为了清楚，这里还是把配置列出来</p>
 <p>1、pom 中引入相关包</p>
@@ -1775,7 +1775,7 @@ Java : 1.8</p>
 </span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="p">}</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w"></span><span class="p">}</span><span class="w">
 </span></span></span></code></pre></div><p>4、启动服务，之后访问 Eureka ，可以看到服务已注册成功</p>
-<p><img src="https://hexo.moonkite.cn/blog/273364-20190725090702926-870149340.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/273364-20190725090702926-870149340.png"></p>
 <p><em>配置 Spring Cloud Config 客户端</em></p>
 <p>客户端的配置相对来说变动大一点，加入了 Eureka 之后，就不用再直接和配置中心服务端打交道了，要通过 Eureka 来访问。另外，还是要注意客户端的 application 名称要和 github 中配置文件的名称一致。</p>
 <p>1、pom 中引入相关的包</p>
@@ -1873,7 +1873,7 @@ Java : 1.8</p>
 <h2 id="注意事项"><em>注意事项</em></h2>
 <p><em>1.</em> 在 git 上的配置文件的名字要和 config 的 client 端的 application name 对应；</p>
 <p><em>2.</em> 在结合 eureka 的场景中，关于 eureka 和 git config 相关的配置要放在 bootstrap.yml 中，否则会请求默认的 config server 配置，这是因为当你加了配置中心，服务就要先去配置中心获取配置，而这个时候，application.yml 配置文件还没有开始加载，而 bootstrap.yml 是最先加载的。</p>
-]]></content:encoded></item><item><title>5. 服务注册发现、配置中心集一体的 Spring Cloud Consul</title><link>https://www.moonkite.cn/category/SpringCloud/5-%E6%9C%8D%E5%8A%A1%E6%B3%A8%E5%86%8C%E5%8F%91%E7%8E%B0%E9%85%8D%E7%BD%AE%E4%B8%AD%E5%BF%83%E9%9B%86%E4%B8%80%E4%BD%93%E7%9A%84-Spring-Cloud-Consul/</link><pubDate>Fri, 02 Jun 2023 08:56:23 +0800</pubDate><guid>https://www.moonkite.cn/category/SpringCloud/5-%E6%9C%8D%E5%8A%A1%E6%B3%A8%E5%86%8C%E5%8F%91%E7%8E%B0%E9%85%8D%E7%BD%AE%E4%B8%AD%E5%BF%83%E9%9B%86%E4%B8%80%E4%BD%93%E7%9A%84-Spring-Cloud-Consul/</guid><description>前面讲了 Eureka 和 Spring Cloud Config，今天介绍一个全能选手 「Consul」。它是 HashiCorp 公司推出，用于提供服务发现和服务配置的工具。用 go 语言开发，具有很好</description><content:encoded><![CDATA[<blockquote>
+]]></content:encoded></item><item><title>5. 服务注册发现、配置中心集一体的 Spring Cloud Consul</title><link>https://www.showcodeba.com/category/SpringCloud/5-%E6%9C%8D%E5%8A%A1%E6%B3%A8%E5%86%8C%E5%8F%91%E7%8E%B0%E9%85%8D%E7%BD%AE%E4%B8%AD%E5%BF%83%E9%9B%86%E4%B8%80%E4%BD%93%E7%9A%84-Spring-Cloud-Consul/</link><pubDate>Fri, 02 Jun 2023 08:56:23 +0800</pubDate><guid>https://www.showcodeba.com/category/SpringCloud/5-%E6%9C%8D%E5%8A%A1%E6%B3%A8%E5%86%8C%E5%8F%91%E7%8E%B0%E9%85%8D%E7%BD%AE%E4%B8%AD%E5%BF%83%E9%9B%86%E4%B8%80%E4%BD%93%E7%9A%84-Spring-Cloud-Consul/</guid><description>前面讲了 Eureka 和 Spring Cloud Config，今天介绍一个全能选手 「Consul」。它是 HashiCorp 公司推出，用于提供服务发现和服务配置的工具。用 go 语言开发，具有很好</description><content:encoded><![CDATA[<blockquote>
 <p>前面讲了 Eureka 和 Spring Cloud Config，今天介绍一个全能选手 「Consul」。它是 HashiCorp 公司推出，用于提供服务发现和服务配置的工具。用 go 语言开发，具有很好的可移植性。被 Spring Cloud 纳入其中，Eureka 停止新版本开发，更多的想让开发者使用 Consul 来作为服务注册发现使用。</p>
 </blockquote>
 <p>Consul 提供的功能包括如下几个：</p>
@@ -1981,7 +1981,7 @@ Java : 1.8</p>
 <p>与 Eureka 不同，Consul 需要独立安装，可以到官网（https://www.consul.io/downloads.html）下载。具体操作系统的安装方式不同，可参考官网。</p>
 <p>Consul 提供了一系列的参数，用于在命令行执行。Consul 默认提供了 web UI 界面来查看配置。通过访问 server 的 8500 端口可以访问到 web UI 控制台。</p>
 <p>开发过程中，我们可以通过命令 <code>consul agent -dev</code> 来启动开发模式，启动成功后，访问 localhost:8500 可以看到当前 consul 的所有服务。如下图：
-<img src="https://hexo.moonkite.cn/blog/273364-20190827215917671-1664797359.png" alt=""></p>
+<img src="https://hexo.moonkite.cn/blog/273364-20190827215917671-1664797359.png"></p>
 <p>更多的在生成环境的部署可自行搜索相关介绍，这里暂时只用 dev 模式启动，用来介绍 Spring Cloud Consul 的使用。</p>
 <h2 id="实现服务提供者"><strong>实现服务提供者</strong></h2>
 <p>1、引用 spring-cloud-consul</p>
@@ -2070,7 +2070,7 @@ Java : 1.8</p>
 </span></span></span><span class="line"><span class="cl"><span class="w"></span><span class="p">}</span><span class="w">
 </span></span></span></code></pre></div><p>@EnableDiscoveryClient 注解标示这是一个 client 端。</p>
 <p>启动这个服务提供者，打开 http://localhost:8500 可以看到这个服务
-<img src="https://hexo.moonkite.cn/blog/273364-20190827215945600-2102829205.png" alt=""></p>
+<img src="https://hexo.moonkite.cn/blog/273364-20190827215945600-2102829205.png"></p>
 <p>##<strong>实现服务消费者</strong></p>
 <p>1、引用相关 maven 包，除了引用与上面服务提供者相同的包外，还引用了 openFeign</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-xml" data-lang="xml"><span class="line"><span class="cl"><span class="nt">&lt;dependency&gt;</span>
@@ -2269,7 +2269,7 @@ Java : 1.8</p>
 </span></span></span><span class="line"><span class="cl"><span class="w">      </span><span class="nt">discovery</span><span class="p">:</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">        </span><span class="nt">register</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="w">
 </span></span></span></code></pre></div><p>对应到 consul 上，key/value 里的配置如下：
-<img src="https://hexo.moonkite.cn/blog/273364-20190827220016543-942585908.png" alt=""></p>
+<img src="https://hexo.moonkite.cn/blog/273364-20190827220016543-942585908.png"></p>
 <p>3、application.yml 配置文件内容</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-yaml" data-lang="yaml"><span class="line"><span class="cl"><span class="nt">spring</span><span class="p">:</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w">  </span><span class="nt">application</span><span class="p">:</span><span class="w">
@@ -2374,7 +2374,7 @@ Java : 1.8</p>
 </span></span></span></code></pre></div><p>6、最后，启动应用，访问 RestController 中的 RESTful 接口即可看到配置文件内容。</p>
 <p>与 Spring Cloud Config 相比，Consul 在控制台修改配置后，会立即更新，不用再结合 Spring Cloud Bus 之类的配合了。</p>
 <p><a href="https://github.com/huzhicheng/spring-cloud-study/tree/master/consul">源码地址</a></p>
-]]></content:encoded></item><item><title>6. Spring Cloud 系列之 Spring Cloud Stream</title><link>https://www.moonkite.cn/category/SpringCloud/6-Spring-Cloud-%E7%B3%BB%E5%88%97%E4%B9%8B-Spring-Cloud-Stream/</link><pubDate>Fri, 02 Jun 2023 08:56:23 +0800</pubDate><guid>https://www.moonkite.cn/category/SpringCloud/6-Spring-Cloud-%E7%B3%BB%E5%88%97%E4%B9%8B-Spring-Cloud-Stream/</guid><description>Spring Cloud Stream 是消息中间件组件，它集成了 kafka 和 rabbitmq 。本篇文章以 Rabbit MQ 为消息中间件系统为基础，介绍 Spring Cloud Stream 的使用。如果你没有用过消息中间件，可以到 RabbitMQ 的官网看一</description><content:encoded><![CDATA[<blockquote>
+]]></content:encoded></item><item><title>6. Spring Cloud 系列之 Spring Cloud Stream</title><link>https://www.showcodeba.com/category/SpringCloud/6-Spring-Cloud-%E7%B3%BB%E5%88%97%E4%B9%8B-Spring-Cloud-Stream/</link><pubDate>Fri, 02 Jun 2023 08:56:23 +0800</pubDate><guid>https://www.showcodeba.com/category/SpringCloud/6-Spring-Cloud-%E7%B3%BB%E5%88%97%E4%B9%8B-Spring-Cloud-Stream/</guid><description>Spring Cloud Stream 是消息中间件组件，它集成了 kafka 和 rabbitmq 。本篇文章以 Rabbit MQ 为消息中间件系统为基础，介绍 Spring Cloud Stream 的使用。如果你没有用过消息中间件，可以到 RabbitMQ 的官网看一</description><content:encoded><![CDATA[<blockquote>
 <p>Spring Cloud Stream 是消息中间件组件，它集成了 kafka 和 rabbitmq 。本篇文章以 Rabbit MQ 为消息中间件系统为基础，介绍 Spring Cloud Stream 的使用。如果你没有用过消息中间件，可以到 RabbitMQ 的官网看一下，或者参考这个 <a href="http://rabbitmq.mr-ping.com/">http://rabbitmq.mr-ping.com/</a>。理解了消息中间件的设计，才能更好的使用它。</p>
 </blockquote>
 <h2 id="消息中间的几大应用场景"><strong>消息中间的几大应用场景</strong></h2>
@@ -2393,7 +2393,7 @@ Java : 1.8</p>
 <p><em>Destination Binders</em>：目标绑定器，目标指的是 kafka 还是 RabbitMQ，绑定器就是封装了目标中间件的包。如果操作的是 kafka 就使用 kafka binder ，如果操作的是 RabbitMQ 就使用 rabbitmq binder。</p>
 <p><em>Destination Bindings</em>：外部消息传递系统和应用程序之间的桥梁，提供消息的“生产者”和“消费者”（由目标绑定器创建）</p>
 <p><em>Message</em>：一种规范化的数据结构，生产者和消费者基于这个数据结构通过外部消息系统与目标绑定器和其他应用程序通信。</p>
-<p><img src="https://hexo.moonkite.cn/blog/273364-20190924095629304-2092960942.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/273364-20190924095629304-2092960942.png"></p>
 <p>可能看完了上面的三个概念仍然是一头雾水，没有关系，实践过程中自然就明白了。</p>
 <h2 id="先来一个最简单的例子"><strong>先来一个最简单的例子</strong></h2>
 <p>因为用到的是 rabbitmq，所以在本地搭好 rabbitmq 环境，然后装好 rabbitmq-management 插件，这样就可以访问 web UI 界面了，默认是 15672 端口。</p>
@@ -2479,13 +2479,13 @@ Java : 1.8</p>
 </span></span></span><span class="line"><span class="cl"><span class="w"></span><span class="p">}</span><span class="w">
 </span></span></span></code></pre></div><p>在方法 <code>processMyMessage()</code> 上使用 <code>@StreamListener</code> 注解，表示对消息进行订阅监控，指定 binding 的名称，其中 Processor.INPUT 就是 Sink 的 input ，也就是字符串 <code>input</code> ,对应的上面的配置文件，就是 spring.cloud.stream.bindings.input。</p>
 <p>启动 DefaultApplication ，可以在 rabbitmq 管理控制台的 exchanges 中看到增加的这几个 bindings 。</p>
-<p><img src="https://hexo.moonkite.cn/blog/273364-20190924095714758-1384799908.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/273364-20190924095714758-1384799908.png"></p>
 <p>可以看到 exchange 的名称对应的就是 bindings 的两个 input 和 两个 output 的 destination 的值。</p>
 <p><strong>用 rabbitmq UI 控制台发送消息测试</strong></p>
 <p>点击上图的 default.input.messages 进入 exchange 详请页面，在 publish message 部分填写上 Payload ，然后点击 Publish message 按钮。</p>
-<p><img src="https://hexo.moonkite.cn/blog/273364-20190924095740025-1689503088.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/273364-20190924095740025-1689503088.png"></p>
 <p>之后回到 DefaultApplication 的输出控制台，会看到消息已经被接收。
-<img src="https://hexo.moonkite.cn/blog/273364-20190924095756361-682131929.png" alt=""></p>
+<img src="https://hexo.moonkite.cn/blog/273364-20190924095756361-682131929.png"></p>
 <h2 id="模拟一个日志处理"><strong>模拟一个日志处理</strong></h2>
 <p>接下来模拟生产者和消费者处理消息的过程，模拟一个日志处理的过程。</p>
 <ul>
@@ -2652,7 +2652,7 @@ Java : 1.8</p>
 </span></span></span></code></pre></div><p>之后，访问链接：</p>
 <p>http://localhost:8202/sendLogMessage?message=原始日志</p>
 <p>可以在消费服务端看到如下输出：
-<img src="https://hexo.moonkite.cn/blog/273364-20190924095820387-1315301053.png" alt=""></p>
+<img src="https://hexo.moonkite.cn/blog/273364-20190924095820387-1315301053.png"></p>
 <h2 id="其他"><strong>其他</strong></h2>
 <p>消息除了可以是字符串类型，还可以是其他类型，也可以是实体类型，例如</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-java" data-lang="java"><span class="line"><span class="cl"><span class="nd">@GetMapping</span><span class="p">(</span><span class="n">value</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&#34;sendObjectLogMessage&#34;</span><span class="p">)</span><span class="w"> 
@@ -2668,7 +2668,7 @@ Java : 1.8</p>
 </span></span></span></code></pre></div><p>上面代码发送了一个 LogInfo 实体对象，在消费者端依然可以用字符串类型接收，因为 @StreamListener 注解会默认把实体转为 json 字符串。</p>
 <p>另外，可以试着启动两个消费者端，把 group 设置成相同的，这时，发送的消息只会被一个消费者接收。</p>
 <p>如果把 group 设置成不一样的，那么发送的消息会被两个消费者接收。</p>
-]]></content:encoded></item><item><title>7. 网关我选 Spring Cloud Gateway</title><link>https://www.moonkite.cn/category/SpringCloud/7-Spring-Cloud-Gateway-%E7%BD%91%E5%85%B3%E7%9A%84%E4%BD%BF%E7%94%A8/</link><pubDate>Fri, 02 Jun 2023 08:56:23 +0800</pubDate><guid>https://www.moonkite.cn/category/SpringCloud/7-Spring-Cloud-Gateway-%E7%BD%91%E5%85%B3%E7%9A%84%E4%BD%BF%E7%94%A8/</guid><description>网关可提供请求路由与组合、协议转换、安全认证、服务鉴权、流量控制与日志监控等服务。可选的网关有不少，比如 Nginx、高性能网关 OpenRes</description><content:encoded><![CDATA[<p>网关可提供<strong>请求路由与组合</strong>、<strong>协议转换</strong>、<strong>安全认证</strong>、<strong>服务鉴权</strong>、<strong>流量控制</strong>与<strong>日志监控</strong>等服务。可选的网关有不少，比如 Nginx、高性能网关 OpenResty、Linkerd 以及 Spring Cloud Gateway。</p>
+]]></content:encoded></item><item><title>7. 网关我选 Spring Cloud Gateway</title><link>https://www.showcodeba.com/category/SpringCloud/7-Spring-Cloud-Gateway-%E7%BD%91%E5%85%B3%E7%9A%84%E4%BD%BF%E7%94%A8/</link><pubDate>Fri, 02 Jun 2023 08:56:23 +0800</pubDate><guid>https://www.showcodeba.com/category/SpringCloud/7-Spring-Cloud-Gateway-%E7%BD%91%E5%85%B3%E7%9A%84%E4%BD%BF%E7%94%A8/</guid><description>网关可提供请求路由与组合、协议转换、安全认证、服务鉴权、流量控制与日志监控等服务。可选的网关有不少，比如 Nginx、高性能网关 OpenRes</description><content:encoded><![CDATA[<p>网关可提供<strong>请求路由与组合</strong>、<strong>协议转换</strong>、<strong>安全认证</strong>、<strong>服务鉴权</strong>、<strong>流量控制</strong>与<strong>日志监控</strong>等服务。可选的网关有不少，比如 Nginx、高性能网关 OpenResty、Linkerd 以及 Spring Cloud Gateway。</p>
 <p>如果是真的追求高性能，那肯定是选择 Nginx 或者 OpenResty 无疑了， 但是对性能要求不是很高的话，并且又在用 Spring Cloud 系列，那当然就要选择 Spring Cloud Gateway 了。</p>
 <p>网关的基础就是路由功能，通俗解释就是地址转发，将一个请求地址转发到实际的服务地址。比如请求的是 <a href="http://xxx.com/api">http://xxx.com/api</a> 的路由地址，实际上会被转发到 <a href="http://xxx.com:8888">http://xxx.com:8888</a> 上来，这就是个最简单的路由方式。</p>
 <p>我们可以理解为 Spring Cloud Gateway 就是针对进来的请求做各种判断和处理，比如说判断请求的合法性、权限验证，请求地址改写，请求参数、头信息、cookie 信息的分析和改写，请求速率控制，日志留存等。而这些都可以方便的通过 Predicate 和 GatewayFilter 来组合实现。</p>
@@ -2783,7 +2783,7 @@ Java : 1.8</p>
 </span></span></span><span class="line"><span class="cl"><span class="w"></span><span class="p">}</span><span class="w">
 </span></span></span></code></pre></div><p>上面的这段代码和前面的配置文件的内容是同样的作用。只要实现一个返回类型为 <code>RouteLocator</code>，参数为 <code>RouteLocatorBuilder</code>类型的 Bean。</p>
 <p>你看后面那一连串的 r.path().filters().uri() 了吗，用它们就可以简单的配置出路由规则，而且可读性也比较强。另外，Gateway 还套用了 Predicate 的规则来构建更加灵活、复杂的路由规则。Predicate 是 Java 8 增加的逻辑计算库，有 negate()、and()、or()、isEqual()几个方法。具体的代码在 PredicateSpec 和 UriSpec 这两个类里，一目了然。</p>
-<p><img src="https://hexo.moonkite.cn/blog/273364-20191011084336725-1715618532.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/273364-20191011084336725-1715618532.png"></p>
 <p>PredicateSpec 里有这么多方法，都可以结合 and、or 组合起来使用。</p>
 <p>接下来就说到 filter，Gateway 内置了很多的 filter，可以在 GatewayFilterSpec 类下找到方法封装，每一个 filter 都由一个 factory 的 apply 实现，都在 <code>org.springframework.cloud.gateway.filter.factory</code>包下，有必要的话可以直接看源码。 比如上面用到的 StripPrefix。还有 addResponseHeader，它的作用是在 Response 对象的 header 中添加请求头。</p>
 <p><em>启动网关服务</em></p>
@@ -2793,8 +2793,8 @@ Java : 1.8</p>
 <p>一种方式是在微服务的配置文件中配置上<code>server.servlet.context-path</code>。</p>
 <p>还有一种方式就是在路由规则的 path 中配置，然后加上 StripPrefix 配置，选择性的去掉请求 url 中的某些部分。比如我们请求 Gateway的地址为 order-service/order/get，则经过 StripPrefix(1) 之后，会把请求地址变为 order/get，然后根据路由规则定向到具体的微服务地址或者特定的 url。</p>
 <p>本篇就介绍 Spring Cloud Gateway 的基本用法，后续还会有关于集成安全认证、鉴权、限流、日志等相关内容，敬请关注。</p>
-]]></content:encoded></item><item><title>8. Spring Cloud OAuth2 实现用户认证及单点登录</title><link>https://www.moonkite.cn/category/SpringCloud/8-Spring-Cloud-OAuth2-%E5%AE%9E%E7%8E%B0%E7%94%A8%E6%88%B7%E8%AE%A4%E8%AF%81%E5%8F%8A%E5%8D%95%E7%82%B9%E7%99%BB%E5%BD%95/</link><pubDate>Fri, 02 Jun 2023 08:56:23 +0800</pubDate><guid>https://www.moonkite.cn/category/SpringCloud/8-Spring-Cloud-OAuth2-%E5%AE%9E%E7%8E%B0%E7%94%A8%E6%88%B7%E8%AE%A4%E8%AF%81%E5%8F%8A%E5%8D%95%E7%82%B9%E7%99%BB%E5%BD%95/</guid><description>OAuth 2 有四种授权模式，分别是授权码模式（authorization code）、简化模式（implicit）、密码模式（resource owner password cr</description><content:encoded><![CDATA[<p>OAuth 2 有四种授权模式，分别是授权码模式（authorization code）、简化模式（implicit）、密码模式（resource owner password credentials）、客户端模式（client credentials），具体 OAuth2 是什么，可以参考这篇文章。(<a href="http://www.ruanyifeng.com/blog/2014/05/oauth_2_0.html">http://www.ruanyifeng.com/blog/2014/05/oauth_2_0.html</a>)</p>
-<p><img src="https://hexo.moonkite.cn/blog/bg2014051203.png" alt=""></p>
+]]></content:encoded></item><item><title>8. Spring Cloud OAuth2 实现用户认证及单点登录</title><link>https://www.showcodeba.com/category/SpringCloud/8-Spring-Cloud-OAuth2-%E5%AE%9E%E7%8E%B0%E7%94%A8%E6%88%B7%E8%AE%A4%E8%AF%81%E5%8F%8A%E5%8D%95%E7%82%B9%E7%99%BB%E5%BD%95/</link><pubDate>Fri, 02 Jun 2023 08:56:23 +0800</pubDate><guid>https://www.showcodeba.com/category/SpringCloud/8-Spring-Cloud-OAuth2-%E5%AE%9E%E7%8E%B0%E7%94%A8%E6%88%B7%E8%AE%A4%E8%AF%81%E5%8F%8A%E5%8D%95%E7%82%B9%E7%99%BB%E5%BD%95/</guid><description>OAuth 2 有四种授权模式，分别是授权码模式（authorization code）、简化模式（implicit）、密码模式（resource owner password cr</description><content:encoded><![CDATA[<p>OAuth 2 有四种授权模式，分别是授权码模式（authorization code）、简化模式（implicit）、密码模式（resource owner password credentials）、客户端模式（client credentials），具体 OAuth2 是什么，可以参考这篇文章。(<a href="http://www.ruanyifeng.com/blog/2014/05/oauth_2_0.html">http://www.ruanyifeng.com/blog/2014/05/oauth_2_0.html</a>)</p>
+<p><img src="https://hexo.moonkite.cn/blog/bg2014051203.png"></p>
 <p>本文我们将使用授权码模式和密码模式两种方式来实现用户认证和授权管理。</p>
 <p>OAuth2 其实是一个关于授权的网络标准，它制定了设计思路和运行流程，利用这个标准我们其实是可以自己实现 OAuth2 的认证过程的。今天要介绍的 spring-cloud-starter-oauth2 ，其实是 Spring Cloud 按照 OAuth2 的标准并结合 spring-security 封装好的一个具体实现。</p>
 <h3 id="什么情况下需要用-oauth2">什么情况下需要用 OAuth2</h3>
@@ -2810,7 +2810,7 @@ Java : 1.8</p>
 <p>订单服务：oauth2-client-order-server，微服务之一，接收到请求后会到认证中心验证。</p>
 <p>用户服务：oauth2-client-user-server，微服务之二，接收到请求后会到认证中心验证。</p>
 <p>客户端：例如 APP 端、web 端 等终端</p>
-<p><img src="https://hexo.moonkite.cn/blog/273364-20191023100717630-187909841.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/273364-20191023100717630-187909841.png"></p>
 <p>上图描述了使用了 OAuth2 的客户端与微服务间的请求过程。大致的过程就是客户端用用户名和密码到认证服务端换取 token，返回给客户端，客户端拿着 token 去各个微服务请求数据接口，一般这个 token 是放到 header 中的。当微服务接到请求后，先要拿着 token 去认证服务端检查 token 的合法性，如果合法，再根据用户所属的角色及具有的权限动态的返回数据。</p>
 <h5 id="创建并配置认证服务端">创建并配置认证服务端</h5>
 <p>配置最多的就是认证服务端，验证账号、密码，存储 token，检查 token ,刷新 token 等都是认证服务端的工作。</p>
@@ -3065,7 +3065,7 @@ Java : 1.8</p>
 </span></span></span></code></pre></div><p>第一行代码是允许客户端访问 OAuth2 授权接口，否则请求 token 会返回 401。</p>
 <p>第二行和第三行分别是允许已授权用户访问 checkToken 接口和获取 token 接口。</p>
 <p>完成之后，启动项目，如果你用的是 IDEA 会在下方的 Mapping 窗口中看到 oauth2 相关的 RESTful 接口。
-<img src="https://hexo.moonkite.cn/blog/273364-20191023100737268-1008858850.png" alt=""></p>
+<img src="https://hexo.moonkite.cn/blog/273364-20191023100737268-1008858850.png"></p>
 <p>主要有如下几个：</p>
 <pre tabindex="0"><code>POST /oauth/authorize  授权码模式认证授权接口
 GET/POST /oauth/token  获取 token 的接口
@@ -3192,7 +3192,7 @@ POST  /oauth/check_token  检查 token 合法性接口
 <p>username=admin 和 password=123456 就相当于在 web 端登录界面输入的用户名和密码，我们在认证服务端配置中固定了用户名是 admin 、密码是 123456，而线上环境中则应该通过查询数据库获取。</p>
 <p>scope=all 是权限有关的，在认证服务的 OAuthConfig 中指定了 scope 为 all 。</p>
 <p>Authorization 要加在请求头中，格式为 Basic 空格 base64(clientId:clientSecret)，这个微服务客户端的 client-id 是 user-client，client-secret 是 user-secret-8888，将这两个值通过冒号连接，并使用 base64 编码(user-client:user-secret-8888)之后的值为 dXNlci1jbGllbnQ6dXNlci1zZWNyZXQtODg4OA==，可以通过 <a href="https://www.sojson.com/base64.html">https://www.sojson.com/base64.html</a> 在线编码获取。</p>
-<p><img src="https://hexo.moonkite.cn/blog/273364-20191023100753748-945717226.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/273364-20191023100753748-945717226.png"></p>
 <p>运行请求后，如果参数都正确的话，获取到的返回内容如下，是一段 json 格式</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"><span class="p">{</span>
 </span></span><span class="line"><span class="cl">  <span class="nt">&#34;access_token&#34;</span><span class="p">:</span> <span class="s2">&#34;9f958300-5005-46ea-9061-323c9e6c7a4d&#34;</span><span class="p">,</span>
@@ -3322,7 +3322,7 @@ expires_in：token 的过期时间(秒)</p>
 </span></span><span class="line"><span class="cl">  <span class="nt">&#34;jti&#34;</span><span class="p">:</span> <span class="s2">&#34;8cca29af-ea77-4fe6-9fe1-327415dcd21d&#34;</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><p>我们已经看到返回的 token 是 JWT 格式了，到 JWT 在线解码网站 <a href="https://jwt.io/">https://jwt.io/</a> 或者 <a href="http://jwt.calebb.net/">http://jwt.calebb.net/</a>将 token 解码看一下</p>
-<p><img src="https://hexo.moonkite.cn/blog/273364-20191023100809148-1936501614.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/273364-20191023100809148-1936501614.png"></p>
 <p>看到了没，user_name、client_id 等信息都在其中。</p>
 <h6 id="拿着返回的-token-请求用户客户端接口">拿着返回的 token 请求用户客户端接口</h6>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-properties" data-lang="properties"><span class="line"><span class="cl"><span class="na">GET</span> <span class="s">http://localhost:6101/client-user/get</span>
@@ -3426,7 +3426,7 @@ expires_in：token 的过期时间(秒)</p>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span></code></pre></div><p>以上就是 password 模式的完整过程，源码放到了 github 上，有需要的可以去看一下。</p>
 <p><a href="https://github.com/huzhicheng/spring-cloud-study/tree/master/oauth2">源码地址</a></p>
-]]></content:encoded></item><item><title>9. 微信授权就是这个原理，Spring Cloud OAuth2 授权码模式</title><link>https://www.moonkite.cn/category/SpringCloud/9-%E5%BE%AE%E4%BF%A1%E6%8E%88%E6%9D%83%E5%B0%B1%E6%98%AF%E8%BF%99%E4%B8%AA%E5%8E%9F%E7%90%86Spring-Cloud-OAuth2-%E6%8E%88%E6%9D%83%E7%A0%81%E6%A8%A1%E5%BC%8F/</link><pubDate>Fri, 02 Jun 2023 08:56:23 +0800</pubDate><guid>https://www.moonkite.cn/category/SpringCloud/9-%E5%BE%AE%E4%BF%A1%E6%8E%88%E6%9D%83%E5%B0%B1%E6%98%AF%E8%BF%99%E4%B8%AA%E5%8E%9F%E7%90%86Spring-Cloud-OAuth2-%E6%8E%88%E6%9D%83%E7%A0%81%E6%A8%A1%E5%BC%8F/</guid><description>上一篇文章Spring Cloud OAuth2 实现单点登录介绍了使用 password 模式进行身份认证和单点登录。本篇介绍 Spring Cloud OAuth2 的另外一种授权模式-授权码模式。 授权码模式的认证</description><content:encoded><![CDATA[<blockquote>
+]]></content:encoded></item><item><title>9. 微信授权就是这个原理，Spring Cloud OAuth2 授权码模式</title><link>https://www.showcodeba.com/category/SpringCloud/9-%E5%BE%AE%E4%BF%A1%E6%8E%88%E6%9D%83%E5%B0%B1%E6%98%AF%E8%BF%99%E4%B8%AA%E5%8E%9F%E7%90%86Spring-Cloud-OAuth2-%E6%8E%88%E6%9D%83%E7%A0%81%E6%A8%A1%E5%BC%8F/</link><pubDate>Fri, 02 Jun 2023 08:56:23 +0800</pubDate><guid>https://www.showcodeba.com/category/SpringCloud/9-%E5%BE%AE%E4%BF%A1%E6%8E%88%E6%9D%83%E5%B0%B1%E6%98%AF%E8%BF%99%E4%B8%AA%E5%8E%9F%E7%90%86Spring-Cloud-OAuth2-%E6%8E%88%E6%9D%83%E7%A0%81%E6%A8%A1%E5%BC%8F/</guid><description>上一篇文章Spring Cloud OAuth2 实现单点登录介绍了使用 password 模式进行身份认证和单点登录。本篇介绍 Spring Cloud OAuth2 的另外一种授权模式-授权码模式。 授权码模式的认证</description><content:encoded><![CDATA[<blockquote>
 <p>上一篇文章<a href="https://www.moonkite.cn/category/SpringCloud/8-Spring-Cloud-OAuth2-%E5%AE%9E%E7%8E%B0%E7%94%A8%E6%88%B7%E8%AE%A4%E8%AF%81%E5%8F%8A%E5%8D%95%E7%82%B9%E7%99%BB%E5%BD%95/">Spring Cloud OAuth2 实现单点登录</a>介绍了使用 password 模式进行身份认证和单点登录。本篇介绍 Spring Cloud OAuth2 的另外一种授权模式-授权码模式。</p>
 </blockquote>
 <p>授权码模式的认证过程是这样的：</p>
@@ -3550,11 +3550,11 @@ expires_in：token 的过期时间(秒)</p>
 <pre tabindex="0"><code>http://localhost:6001/oauth/authorize?client_id=code-client&amp;response_type=code&amp;redirect_uri=http://localhost:6102/client-authcode/login 
 </code></pre><p>注意 response_type 参数设置为 code，redirect_uri 设置为数据库中插入的回调地址。</p>
 <p>**2、**输入上面地址后，会自动跳转到认证服务端的登录页面，输入用户名、密码，这里用户名是 admin，密码是 123456
-<img src="https://hexo.moonkite.cn/blog/273364-20191107100706180-194452156.png" alt=""></p>
+<img src="https://hexo.moonkite.cn/blog/273364-20191107100706180-194452156.png"></p>
 <p>**3、**点击确定后，来到授权确认页面，页面上有 Authorize 和 Deny (授权和拒绝)两个按钮。可通过将 autoapprove 字段设置为 0 来取消此页面的展示，默认直接同意授权。
-<img src="https://hexo.moonkite.cn/blog/273364-20191107100718252-1368402091.png" alt=""></p>
+<img src="https://hexo.moonkite.cn/blog/273364-20191107100718252-1368402091.png"></p>
 <p>**4、**点击同意授权后，跳转到了回调地址，虽然是 404 ，但是我们只是为了拿到 code 参数，注意地址后面的 code 参数。
-<img src="https://hexo.moonkite.cn/blog/273364-20191107100737632-1410280038.png" alt=""></p>
+<img src="https://hexo.moonkite.cn/blog/273364-20191107100737632-1410280038.png"></p>
 <p>**5、**拿到这个 code 参数是为了向认证服务器 /oauth/token 接口请求 access_token ，继续用 REST Client 发送请求，同样的，你也可以用 postman 等工具测试。</p>
 <p>注意 grant_type 参数设置为 authorization_code，code 就是上一步回调地址中加上的，redirect_uri 仍然要带上，回作为验证条件，如果不带或者与前面设置的不一致，会出现错误。</p>
 <p>请求头 Authorization ，仍然是 Basic + 空格 + base64(client_id:client_secret)，可以通过 <a href="https://www.sojson.com/base64.html">https://www.sojson.com/base64.html</a> 网站在线做 base64 编码。</p>
@@ -3674,21 +3674,21 @@ expires_in：token 的过期时间(秒)</p>
 </span></span></span></code></pre></div><p>其中 index() 方法是为了展示 thymeleaf 模板，login 方法就是回调接口，这里用了 okhttp3 用作接口请求，请求认证服务端的 /oauth/token 接口来换取 access_token，只是把我们手工测试的步骤自动化了。</p>
 <p><strong>访问 index.html 页面</strong></p>
 <p>我们假设这个页面就是一个网站的首页，未登录的用户会在网站上看到登录按钮，我们访问这个页面：<a href="http://localhost:6102/client-authcode/index">http://localhost:6102/client-authcode/index</a>，看到的页面是这样的
-<img src="https://hexo.moonkite.cn/blog/273364-20191107100802479-1544165549.png" alt=""></p>
+<img src="https://hexo.moonkite.cn/blog/273364-20191107100802479-1544165549.png"></p>
 <p>接下来，点击登录按钮，通过上面的模板代码看出，点击后其实就是跳转到了我们手工测试第一步访问的那个地址，之后的操作和上面手工测试的是一致的，输入用户名密码、点击同意授权。</p>
 <p>接下来，页面跳转回回调地址&lt;http://localhost:6102/client-authcode/login?code=xxx 的时候，login 方法拿到 code 参数，开始构造 post 请求体，并把 Authorization 加入请求头，然后请求 oauth/token 接口，最后将拿到的 token 和 通过 token 解析后的 username 返回给前端，最后呈现的效果如下：
-<img src="https://hexo.moonkite.cn/blog/273364-20191107100813527-883457281.png" alt=""></p>
+<img src="https://hexo.moonkite.cn/blog/273364-20191107100813527-883457281.png"></p>
 <p>最后，拿到 token 后的客户端，就可以将 token 加入到请求头后，去访问需要授权的接口了。</p>
 <p>结合上一篇文章，我们就实现了 password 和 授权码两种模式的 oauth2 认证。</p>
 <p>本篇源码微服务客户端对应的源码地址为: <a href="https://github.com/huzhicheng/spring-cloud-study/tree/master/oauth2/oauth2-client-authorization-code-server">点击查看 github 源码</a></p>
-]]></content:encoded></item><item><title>Java 上进了，JDK21马上就要来了，感受一下它的魅力</title><link>https://www.moonkite.cn/category/java/JDK21%E9%A9%AC%E4%B8%8A%E5%B0%B1%E8%A6%81%E6%9D%A5%E4%BA%86%E6%84%9F%E5%8F%97%E4%B8%80%E4%B8%8B%E5%AE%83%E7%9A%84%E9%AD%85%E5%8A%9B/</link><pubDate>Fri, 02 Jun 2023 08:56:23 +0800</pubDate><guid>https://www.moonkite.cn/category/java/JDK21%E9%A9%AC%E4%B8%8A%E5%B0%B1%E8%A6%81%E6%9D%A5%E4%BA%86%E6%84%9F%E5%8F%97%E4%B8%80%E4%B8%8B%E5%AE%83%E7%9A%84%E9%AD%85%E5%8A%9B/</guid><description>目前 Java 的最新稳定版是 JDK 20，但这是个过渡版，JDK21就是 LTS 版的了，也快要发布了，在今年9月份（也就是2023年9月）就要正式发布了。 但是，</description><content:encoded><![CDATA[<p>目前 Java 的最新稳定版是 JDK 20，但这是个过渡版，JDK21就是 LTS 版的了，也快要发布了，在今年9月份（也就是2023年9月）就要正式发布了。</p>
+]]></content:encoded></item><item><title>Java 上进了，JDK21马上就要来了，感受一下它的魅力</title><link>https://www.showcodeba.com/category/java/JDK21%E9%A9%AC%E4%B8%8A%E5%B0%B1%E8%A6%81%E6%9D%A5%E4%BA%86%E6%84%9F%E5%8F%97%E4%B8%80%E4%B8%8B%E5%AE%83%E7%9A%84%E9%AD%85%E5%8A%9B/</link><pubDate>Fri, 02 Jun 2023 08:56:23 +0800</pubDate><guid>https://www.showcodeba.com/category/java/JDK21%E9%A9%AC%E4%B8%8A%E5%B0%B1%E8%A6%81%E6%9D%A5%E4%BA%86%E6%84%9F%E5%8F%97%E4%B8%80%E4%B8%8B%E5%AE%83%E7%9A%84%E9%AD%85%E5%8A%9B/</guid><description>目前 Java 的最新稳定版是 JDK 20，但这是个过渡版，JDK21就是 LTS 版的了，也快要发布了，在今年9月份（也就是2023年9月）就要正式发布了。 但是，</description><content:encoded><![CDATA[<p>目前 Java 的最新稳定版是 JDK 20，但这是个过渡版，JDK21就是 LTS 版的了，也快要发布了，在今年9月份（也就是2023年9月）就要正式发布了。</p>
 <p>但是，猜都不用猜，你肯定还在用 Java 8 吧！</p>
 <h2 id="更丝滑的并发编程模式">更丝滑的并发编程模式</h2>
 <p>如果说之前的 JDK17你还觉得没必要折腾，那 JDK21确实有必要关注一下了。因为 JDK21 引入了一种新型的并发编程模式。</p>
 <p>当前 Java 中的多线程并发编程绝对是另我们都非常头疼的一部分，感觉就是学起来难啃，用起来难用。但是转头看看使用其他语言的朋友们，根本就没有这个烦恼嘛，比如 GoLang，感觉人家用起来就很丝滑呢。</p>
 <p>JDK21 中就在这方面做了很大的改进，让Java并发编程变得更简单一点，更丝滑一点。确切的说，在 JDK19或JDK20中就有这些改进了。</p>
 <p>那具体是什么呢？让我们来具体来看一下。下面是JDK21的 Feature。</p>
-<p><img src="https://hexo.moonkite.cn/blog/image-20230531172947636.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/image-20230531172947636.png"></p>
 <p>其中<code>Virtual Threads</code>、<code>Scoped Values</code>、<code>Structured Concurrency</code>就是针对多线程并发编程的几个功能。我们今天也主要来说一下他们。</p>
 <h3 id="虚拟线程virtual-threads">虚拟线程（Virtual Threads）</h3>
 <p>虚拟线程是基于协程的线程，它们与其他语言中的协程具有相似之处，但也存在一些不同之处。</p>
@@ -3718,14 +3718,14 @@ expires_in：token 的过期时间(秒)</p>
 <p>作用域值是JDK 20中的一项功能，允许开发人员创建作用域限定的值，这些值限定于特定的线程或任务。作用域值类似于线程本地变量，但是设计为与虚拟线程和结构化并发配合使用。它们允许开发人员以结构化的方式在任务和虚拟线程之间传递值，无需复杂的同步或锁定机制。作用域值可用于在应用程序的不同部分之间传递上下文信息，例如用户身份验证或请求特定数据。</p>
 <h2 id="试验一下">试验一下</h2>
 <p>进行下面的探索之前，你要下载至少 JDK19或者直接下载 JDK20，JDK 20 目前（截止到2023年9月份）是正式发布的最高版本，如果你用 JDK 19的话，没办法体验到Scoped Values的功能。</p>
-<p><img src="https://hexo.moonkite.cn/blog/image-20230428164027447.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/image-20230428164027447.png"></p>
 <p>或者是直接下载 JDK 21 的 Early-Access Builds（早期访问版本）。在这个地址下载 「https://jdk.java.net/21/」，下载对应的版本。</p>
-<p><img src="https://hexo.moonkite.cn/blog/image-20230428165054158.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/image-20230428165054158.png"></p>
 <p>如果你用的是 IDEA ，那你的IDEA 版本最起码是2022.3 这个版本或者之后的，否则不支持这么新的 JDK 版本。</p>
 <p>如果你用的是 JDK19或者 JDK20的话，要在你的项目设置中将 <code>language level</code>设置为19或20的 Preview 级别，否则编译的时候会提示你无法使用预览版的功能，虚拟线程就是预览版的功能。</p>
-<p><img src="https://hexo.moonkite.cn/blog/image-20230428165350127.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/image-20230428165350127.png"></p>
 <p>如果你用的是 JDK21的话，将 <code>language level</code> 设置为 <code>X -Experimental Features</code>，另外，因为 JDK21不属于正式版本，所以需要到 IDEA 的设置中（注意是 IDEA 的设置，不是项目的设置了），将这个项目的 <code>Target bytecode version</code>手动修改为21，目前可选的最高就是20，也就是JDK20。设置为21之后，就可以使用 JDK21中的这些功能了。</p>
-<p><img src="https://hexo.moonkite.cn/blog/image-20230531214527330.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/image-20230531214527330.png"></p>
 <h2 id="虚拟线程的例子">虚拟线程的例子</h2>
 <p>我们现在启动线程是怎么做的呢？</p>
 <p>先声明一个线程类，<code>implements</code> 自 <code>Runnable</code>，并实现 <code>run</code>方法。</p>
@@ -3858,7 +3858,7 @@ expires_in：token 的过期时间(秒)</p>
 </span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="p">}</span><span class="w">
 </span></span></span><span class="line"><span class="cl"><span class="w"></span><span class="p">}</span><span class="w">
 </span></span></span></code></pre></div><p>上面的例子模拟一个用户登录的过程，使用 <code>ScopedValue.newInstance()</code>声明了一个 <code>ScopedValue</code>，用 <code>ScopedValue.where</code>给 <code>ScopedValue</code>设置值，并且使用 run 方法执行接下来要做的事儿，这样一来，<code>ScopedValue</code>就在 run() 的内部随时可获取了，在run方法中，模拟调用了一个service 的login方法，不用传递LoginUser这个参数，就可以直接通过<code>LoginUser.get</code>方法获取当前登录用户的值了。</p>
-]]></content:encoded></item><item><title>Text Box Instant Translation Chrome Extension</title><link>https://www.moonkite.cn/category/product/2-%E6%96%87%E6%9C%AC%E6%A1%86%E5%8D%B3%E6%97%B6%E7%BF%BB%E8%AF%91Chrome%E6%8F%92%E4%BB%B6-English/</link><pubDate>Fri, 02 Jun 2023 08:56:23 +0800</pubDate><guid>https://www.moonkite.cn/category/product/2-%E6%96%87%E6%9C%AC%E6%A1%86%E5%8D%B3%E6%97%B6%E7%BF%BB%E8%AF%91Chrome%E6%8F%92%E4%BB%B6-English/</guid><description>After entering content into input fields on any webpage, it can be translated into a specified target language.</description><content:encoded><![CDATA[<p><a href="https://www.moonkite.cn/category/product/2-%E6%96%87%E6%9C%AC%E6%A1%86%E5%8D%B3%E6%97%B6%E7%BF%BB%E8%AF%91Chrome%E6%8F%92%E4%BB%B6/">中文说明</a>       |        <a href="https://www.moonkite.cn/category/product/2-%E6%96%87%E6%9C%AC%E6%A1%86%E5%8D%B3%E6%97%B6%E7%BF%BB%E8%AF%91Chrome%E6%8F%92%E4%BB%B6-English/">Engilish Introduction</a></p>
+]]></content:encoded></item><item><title>Text Box Instant Translation Chrome Extension</title><link>https://www.showcodeba.com/category/product/2-%E6%96%87%E6%9C%AC%E6%A1%86%E5%8D%B3%E6%97%B6%E7%BF%BB%E8%AF%91Chrome%E6%8F%92%E4%BB%B6-English/</link><pubDate>Fri, 02 Jun 2023 08:56:23 +0800</pubDate><guid>https://www.showcodeba.com/category/product/2-%E6%96%87%E6%9C%AC%E6%A1%86%E5%8D%B3%E6%97%B6%E7%BF%BB%E8%AF%91Chrome%E6%8F%92%E4%BB%B6-English/</guid><description>After entering content into input fields on any webpage, it can be translated into a specified target language.</description><content:encoded><![CDATA[<p><a href="https://www.moonkite.cn/category/product/2-%E6%96%87%E6%9C%AC%E6%A1%86%E5%8D%B3%E6%97%B6%E7%BF%BB%E8%AF%91Chrome%E6%8F%92%E4%BB%B6/">中文说明</a>       |        <a href="https://www.moonkite.cn/category/product/2-%E6%96%87%E6%9C%AC%E6%A1%86%E5%8D%B3%E6%97%B6%E7%BF%BB%E8%AF%91Chrome%E6%8F%92%E4%BB%B6-English/">Engilish Introduction</a></p>
 <p><a href="https://chrome.google.com/webstore/detail/%E6%96%87%E6%9C%AC%E6%A1%86%E7%BF%BB%E8%AF%91/bnfhhmjlkopegjkmhpmegfdpdmfpmbmn/related?hl=zh-CN">Online Install</a></p>
 <p>Offline Install：
 <a href="https://pan.baidu.com/s/1Ob0-mWganRnsqGvoGQVdRg?pwd=n89a">百度网盘</a>
@@ -3867,15 +3867,15 @@ code: n89a</p>
 <p>Video Introduction：<a href="https://www.bilibili.com/video/BV17g4y1A7Fe/?vd_source=d72d86eea40f5750277144c5880966f5">中文介绍</a>，<a href="https://youtu.be/iRNeF2LBT7U">English Introduction</a></p>
 <h2 id="instructions-for-use">Instructions for Use</h2>
 <p>After installation, pin the &ldquo;Text Box Translation&rdquo; plugin to the toolbar.</p>
-<p><img src="https://hexo.moonkite.cn/blog/image-20230627151514437.png" alt="image-20230627151514437"></p>
+<p><img alt="image-20230627151514437" src="https://hexo.moonkite.cn/blog/image-20230627151514437.png"></p>
 <p>Click on the icon of this plugin in the browser toolbar to set the target language and trigger identifier.</p>
-<p><img src="https://hexo.moonkite.cn/blog/image-20230627151633954.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/image-20230627151633954.png"></p>
 <p>After entering the trigger identifier at the end of the input content (i.e., the custom trigger identifier mentioned above), the translation action will be automatically triggered, replacing the original content with the target language.</p>
 <p>Entering &ldquo;你好/lang&rdquo; in the input box will automatically translate the content to &ldquo;Hello&rdquo;.</p>
 <p><strong>It can be used in all input boxes on Google, Google Bard, Twitter, Weibo, Baidu, ChatGPT, and more.</strong></p>
 <p>If you encounter any issues during usage or have any suggestions, feel free to add me as a friend and let me know.</p>
-<p><img src="https://hexo.moonkite.cn/blog/877shots_so%20(1).png" alt=""></p>
-]]></content:encoded></item><item><title>VsCode ChatGPT 插件，一个代码助手</title><link>https://www.moonkite.cn/category/product/1-VsCode-ChatGPT-%E6%8F%92%E4%BB%B6%E4%B8%80%E4%B8%AA%E4%BB%A3%E7%A0%81%E5%8A%A9%E6%89%8B/</link><pubDate>Fri, 02 Jun 2023 08:56:23 +0800</pubDate><guid>https://www.moonkite.cn/category/product/1-VsCode-ChatGPT-%E6%8F%92%E4%BB%B6%E4%B8%80%E4%B8%AA%E4%BB%A3%E7%A0%81%E5%8A%A9%E6%89%8B/</guid><description>一个 VsCode 插件版的代码助手，通过接入 ChatGPT，直接在 VsCode 中向 ChatGPT 提问</description><content:encoded><![CDATA[<p><strong>安装地址</strong>：<a href="https://marketplace.visualstudio.com/items?itemName=fengzheng.code-chatgpt-assistant"><strong>mini ChatGPT</strong></a></p>
+<p><img src="https://hexo.moonkite.cn/blog/877shots_so%20(1).png"></p>
+]]></content:encoded></item><item><title>VsCode ChatGPT 插件，一个代码助手</title><link>https://www.showcodeba.com/category/product/1-VsCode-ChatGPT-%E6%8F%92%E4%BB%B6%E4%B8%80%E4%B8%AA%E4%BB%A3%E7%A0%81%E5%8A%A9%E6%89%8B/</link><pubDate>Fri, 02 Jun 2023 08:56:23 +0800</pubDate><guid>https://www.showcodeba.com/category/product/1-VsCode-ChatGPT-%E6%8F%92%E4%BB%B6%E4%B8%80%E4%B8%AA%E4%BB%A3%E7%A0%81%E5%8A%A9%E6%89%8B/</guid><description>一个 VsCode 插件版的代码助手，通过接入 ChatGPT，直接在 VsCode 中向 ChatGPT 提问</description><content:encoded><![CDATA[<p><strong>安装地址</strong>：<a href="https://marketplace.visualstudio.com/items?itemName=fengzheng.code-chatgpt-assistant"><strong>mini ChatGPT</strong></a></p>
 <p>其实很早之前就想学学 VSCode 插件开发了，但是又不知道做什么，加上我这半吊子前端水平，迟迟没有动手。</p>
 <p>最近 ChatGPT 火的一塌糊涂，我也一直在用，真的非常好用，有些问题之前需要 Google 搜索，现在用 ChatGPT 基本上都能直接解决，效率提升了不少。</p>
 <p>但是吧，浏览器和 IDE 来回切换又很麻烦，所以我灵机一动，那就开发个 ChatGPT 插件吧，即可以学习学习 VSCode 插件开发，又可以做一个方便的效率工具，岂不是一举两得，美哉美哉。</p>
@@ -3888,28 +3888,28 @@ code: n89a</p>
 <li>支持两轮上下文（太多了浪费 tokens），大致等于支持上下文；</li>
 <li>代码美化+格式化，并且可以一键复制，直接粘贴到 vscode 中；</li>
 </ul>
-<p><img src="https://hexo.moonkite.cn/blog/image-20230509181750193.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/image-20230509181750193.png"></p>
 <h2 id="插件安装">插件安装</h2>
 <p><strong>当然了，这是需要科学上网的。</strong></p>
 <p>你可以直接在 VSCode 的商店直接搜索 <code>mini ChatGPT</code>安装。</p>
-<p><img src="https://hexo.moonkite.cn/blog/image-20230509183628014.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/image-20230509183628014.png"></p>
 <p>也可以到应用市场上安装。</p>
-<p><img src="https://hexo.moonkite.cn/blog/image-20230509183750997.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/image-20230509183750997.png"></p>
 <p>插件地址：https://marketplace.visualstudio.com/items?itemName=fengzheng.code-chatgpt-assistant</p>
 <h2 id="插件使用">插件使用</h2>
 <ol>
 <li>点击查看-&gt;命令面板，或者使用快捷键（MacOS: Shift + Command + P，Windows:Shift + Control + P</li>
 <li>输入 <code>Chat</code> 并回车。
-<img src="https://hexo.moonkite.cn/blog/20230509111926.png" alt=""></li>
+<img src="https://hexo.moonkite.cn/blog/20230509111926.png"></li>
 <li>如果是首次使用，会弹出提示输入框，在此输入 ChatGPT 的 API。使用的就是原滋原味的 ChatGPT API 接口，官网上都写的很清楚，所以需要使用插件的小伙伴提供自己账号的 API key。下面有介绍如何获取ChatGPT API key。
-<img src="https://hexo.moonkite.cn/blog/20230509112123.png" alt=""></li>
+<img src="https://hexo.moonkite.cn/blog/20230509112123.png"></li>
 <li>之后就可以使用啦
-<img src="https://hexo.moonkite.cn/blog/20230509112311.png" alt=""></li>
+<img src="https://hexo.moonkite.cn/blog/20230509112311.png"></li>
 <li>如果之后想更换 ChatGPT 的 API key，在命令面板中输入 <code>ChatGPT API</code> 即可。</li>
 </ol>
 <p><strong>使用建议</strong></p>
 <p>此插件只有一个 webview 实现，打开之后独占一个 tab，可以设置向左或向右拆分，然后在左侧使用此插件向 ChatGPT 提问，右侧是代码文件，这样就不用来回切换了，而且可以将代码片段一键复制，然后直接运行。</p>
-<p><img src="https://hexo.moonkite.cn/blog/chatgpt.gif" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/chatgpt.gif"></p>
 <p><strong>获取 ChatGPT API key</strong></p>
 <ol>
 <li>
@@ -3922,7 +3922,7 @@ code: n89a</p>
 <p>到<a href="https://platform.openai.com/account/api-keys">个人中心</a> 创建一个 API key。</p>
 </li>
 </ol>
-<p><img src="https://hexo.moonkite.cn/blog/20230509133206.png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/20230509133206.png"></p>
 <h2 id="开发历程">开发历程</h2>
 <p>作为一个后端开发，我的前端水平是非常一般的，所以代码中有瑕疵的地方还请见谅。对了，代码已经放到 GitHub  上了。</p>
 <p>仓库地址：https://github.com/huzhicheng/vscode-ChatGPT</p>
@@ -3946,5 +3946,5 @@ code: n89a</p>
 <p>采用这种方式，几乎可以模拟上下文的操作，但是偶尔会出现错乱，这块儿还有优化空间，还会继续优化。</p>
 <p>如果各位小伙伴使用过程中发现什么问题，或者有什么更好的建议，都可以加我好友直接跟我说。</p>
 <p>欢迎捧场，赶紧用一用吧，觉得好用的话，可以推荐给身边的小伙伴也用一下。</p>
-<p><img src="https://hexo.moonkite.cn/blog/877shots_so%20(1).png" alt=""></p>
+<p><img src="https://hexo.moonkite.cn/blog/877shots_so%20(1).png"></p>
 ]]></content:encoded></item></channel></rss>

@@ -1,2 +1,2 @@
 User-agent: *
-Sitemap: https://www.moonkite.cn/sitemap.xml
+Sitemap: https://www.showcodeba.com/sitemap.xml
